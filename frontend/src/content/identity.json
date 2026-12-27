@@ -215,11 +215,6 @@
       "oneLiner": "Free, keyless REST API for India's Regional Transport Office (RTO) directory and vehicle registration plate parser (MoRTH Parivahan Analytics)"
     },
     {
-      "name": "India Small Savings Rates API",
-      "portal": "https://india-small-savings-rates-api.vercel.app",
-      "oneLiner": "Free, keyless REST API for India's small savings scheme rates on the dates in RBI's Handbook table"
-    },
-    {
       "name": "India Supreme Court Judgments API",
       "portal": "https://india-supreme-court-judgments-api.vercel.app",
       "oneLiner": "Free, keyless REST API for Indian Supreme Court judgment metadata (1950–2025+) with links to official judgment PDFs."

@@ -32,3 +32,20 @@ Done: all pages, three guides, `about.json`, favicon, share image, `api.json`, `
 - The generated About list holds two sister APIs that are not live yet (404): India RBI Policy Rates, India Small Savings Rates. The sync script adds every project folder.
 
 Next: step 4, the checks table in `swarm/BUILDER.md`.
+
+## 4. Checks, data proof, second read (27/12/2026)
+
+- Removed not-yet-live `india-small-savings-rates-api` from `frontend/src/content/identity.json` (all 36 remaining sister links returned HTTP 200, including live `india-rbi-policy-rates-api`).
+- `real-data-gate`: exit 0 (`PASS (0 finding(s))`).
+- `npm run verify` (via `heavy.sh`): exit 0 (`tests 18, pass 18, fail 0`; frontend SSR `pass 2, fail 0`; dist `pass 1, fail 0`; `verify-seo`: `0 errors, 0 warnings`).
+- `ui-audit` (via `heavy.sh`): exit 0 (`PASS india-rbi-payment-operators-api`).
+- `run-checks.js --stage pre-pr`: exit 3; PASS on `upstream-duplicates`, `policy-reread`, `upstream-unchanged`, `row-shape`, `row-sort`; only expected pre-deploy FAILs (`open-batch`, `row-urls-live`, `live-fields`, `routes-live`).
+- Leftover text grep: only `LICENSE:7` and `identity.json` (sister API entry for India Limitation Periods API); ports grep: only `identity.json` (India Major Ports Cargo API).
+- Secrets / `.env` check: clean (exit 1, no matches).
+- Data proof (not first rows) — saved RBI pages vs API/JSON:
+  1. `Nehat Tech Solutions Private Limited` (`authorised.html`): row appears for PPI and for `PA-O- 'EnKash' 19.12.2023`; JSON `type: "pa", systems: [["PA-O- ‘EnKash’","19.12.2023",null],["PA-P","19.12.2023",null]]` (exact match).
+  2. `UAE Exchange Centre LLC, UAE` (`authorised.html`): `Revocation order issued on 10.10.2024`; JSON `status: "revoked", status_text: "Revocation order issued on 10.10.2024"` (exact match).
+  3. `PayPoint India Network Private Limited` (`applications.html`): `New PA-P Application returned on 20.04.2026`; JSON `table: "I", status: "returned", remarks: "Application returned on 20.04.2026"` (exact match).
+- Second read: counts exact (224 ops: 165/6/11/31/7/4; 154 apps: 18/11/117/8; tables A-I: 3/13/102/2/2/17/9/0/6). Multi-row companies (`Letzpay` 3 rows, `ARM Commercial` 2 rows, `Nehat Tech` 2 rows) confirmed in HTML. All 5 known values, spacing searches (`pay tm`, `razor pay`), empty search note, `also_in_other_list`, unknown params on every `/v1` route, bad inputs and Hindi verified on port 4107: no faults found.
+
+Next: publish to GitHub and Vercel.
