@@ -3,8 +3,8 @@ import { SITE_NAME } from './site.js';
 
 const PAGES = {
   '/': {
-    title: `${SITE_NAME}: Limitation Act 1963`,
-    description: 'Free, keyless API for the 137 articles of the Limitation Act, 1963: periods, when time starts, search and a deadline estimate.',
+    title: `${SITE_NAME}: authorised list as JSON`,
+    description: 'Free, keyless API: search the payment companies authorised by RBI, cancelled and revoked ones, and payment aggregator applications.',
   },
   '/docs': {
     title: `API Docs | ${SITE_NAME}`,
@@ -12,19 +12,19 @@ const PAGES = {
   },
   '/playground': {
     title: `API Playground | ${SITE_NAME}`,
-    description: 'Try live requests: search the Limitation Act Schedule, open an article or estimate a filing deadline.',
+    description: 'Try live requests: look up a payment company, list aggregator applications or see the types of payment system.',
   },
   '/guides': {
     title: `Guides | ${SITE_NAME}`,
-    description: 'How to calculate a limitation deadline, recover money lent and count the days for a civil appeal in India.',
+    description: 'How to check a payment aggregator, what in-principle approval means, and which companies lost their RBI authorisation.',
   },
   '/status': {
     title: `Status & Coverage | ${SITE_NAME}`,
-    description: 'What the dataset covers, the source copy of the Act, footnoted amendments and the known gaps.',
+    description: 'What the two RBI lists cover, the date of each list, the number of rows by status, and the known gaps.',
   },
   '/about': {
     title: `About & Contact | ${SITE_NAME}`,
-    description: 'Why the India RBI Payment Operators API exists, where its text comes from, who maintains it and how to report issues.',
+    description: 'Why the India RBI Payment Operators API exists, where its data comes from, who maintains it and how to report issues.',
   },
   '/404': {
     title: `Page Not Found | ${SITE_NAME}`,
@@ -37,14 +37,7 @@ export function metaForPath(route) {
   if (route.startsWith('/guides/')) {
     const id = route.slice('/guides/'.length);
     const guide = GUIDES.find((g) => g.id === id);
-    if (guide) {
-      const shortTitles = {
-        'calculate-limitation-deadline-india': 'How to calculate a limitation deadline in India',
-        'limitation-period-money-lent-india': 'Limitation period to recover money lent in India',
-        'time-limit-to-file-civil-appeal-india': 'Time limit to file a civil appeal in India',
-      };
-      return { title: shortTitles[id] || guide.title, description: guide.summary, guide };
-    }
+    if (guide) return { title: guide.shortTitle, description: guide.summary, guide };
   }
   return PAGES['/404'];
 }

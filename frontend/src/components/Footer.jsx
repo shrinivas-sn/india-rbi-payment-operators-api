@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom';
 import identity from '../content/identity.json';
-import { SOURCE_URL } from '../content/site';
 
 export default function Footer() {
   const { person, project } = identity;
@@ -12,7 +11,7 @@ export default function Footer() {
             Built by <a href={person.url} rel="noopener noreferrer">{person.name}</a>
           </p>
           <p>
-            Text: <a href={SOURCE_URL} target="_blank" rel="noopener noreferrer">Limitation Act, 1963</a>. Not legal advice.
+            Source: Reserve Bank of India. This is an independent project, not an RBI website.
           </p>
         </div>
         <nav className="footer-links" aria-label="Footer">

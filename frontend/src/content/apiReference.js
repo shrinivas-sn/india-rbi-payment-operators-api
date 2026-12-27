@@ -1,45 +1,49 @@
 export const API_ENDPOINTS = [
   {
-    id: 'deadline',
+    id: 'operators',
     method: 'GET',
-    path: '/v1/deadline',
-    summary: 'Estimate the last day to file: the start day is excluded and the Schedule period is added. Returns warnings. Not legal advice.',
-    query: 'article (1 to 137), start (YYYY-MM-DD, the event in time_begins), sub (for articles with parts, e.g. a or b(ii))',
-    params: ['article', 'start', 'sub'],
-    example: '/v1/deadline?article=54&start=2025-03-10',
+    path: '/v1/operators',
+    summary:
+      'Search the companies on RBI\'s list of authorised payment systems, including those whose authorisation was revoked, cancelled or surrendered, or whose operations ceased. The answer also counts matches in the applications list.',
+    query:
+      'q (2 to 100 characters of the company name, not a brand name), type (a value from /v1/types), status (authorised, revoked, ceased, surrendered, cancelled or cancellation_in_process), limit (1 to 300, default 50), offset (0 to 1000)',
+    params: ['q', 'type', 'status', 'limit', 'offset'],
+    example: '/v1/operators?q=one97',
   },
   {
-    id: 'search',
+    id: 'operator',
     method: 'GET',
-    path: '/v1/search',
-    summary: 'Find articles by English words in the Act text or our plain-language notes. All words must match.',
-    query: 'q (required, 2 to 100 characters), limit (1 to 50, default 20)',
-    params: ['q', 'limit'],
-    example: '/v1/search?q=money+lent',
+    path: '/v1/operators/{slug}',
+    summary: 'Every row with this slug. A company has one row for each kind of system, so this can return more than one.',
+    query: 'slug in the path, as given by /v1/operators',
+    params: ['slug'],
+    example: '/v1/operators/paytm-payments-services-limited',
   },
   {
-    id: 'article',
+    id: 'applications',
     method: 'GET',
-    path: '/v1/articles/{n}',
-    summary: 'One article of the Schedule with each period, when time starts, our plain note, amendments and the source page.',
-    query: 'n in the path (1 to 137)',
-    params: ['n'],
-    example: '/v1/articles/116',
+    path: '/v1/applications',
+    summary:
+      'Search payment aggregator applications. An application, even with in-principle approval, is not a final authorisation.',
+    query:
+      'q (as above), status (in_principle, under_process, returned or refused), limit (1 to 300, default 50), offset (0 to 1000)',
+    params: ['q', 'status', 'limit', 'offset'],
+    example: '/v1/applications?q=mpurse',
   },
   {
-    id: 'articles',
+    id: 'types',
     method: 'GET',
-    path: '/v1/articles',
-    summary: 'List articles, optionally for one division, with paging.',
-    query: 'division (suits, appeals or applications), limit (1 to 200, default 50), offset',
-    params: ['division', 'limit', 'offset'],
-    example: '/v1/articles?division=appeals',
+    path: '/v1/types',
+    summary: 'The 14 kinds of payment system, in RBI\'s words, with the number of authorised rows in each.',
+    query: 'none',
+    params: [],
+    example: '/v1/types',
   },
   {
     id: 'meta',
     method: 'GET',
     path: '/v1/meta',
-    summary: 'Source file, its SHA-256, licence, counts and caveats.',
+    summary: 'Source names and dates, file hashes, counts, caveats, and the heading of each application table.',
     query: 'none',
     params: [],
     example: '/v1/meta',
@@ -47,10 +51,28 @@ export const API_ENDPOINTS = [
 ];
 
 export const ERROR_CODES = [
-  ['400', 'INVALID_PARAM', 'Missing, repeated, too long or malformed parameter, or invalid URL encoding.'],
-  ['404', 'UNKNOWN_ARTICLE', 'Not an article number from 1 to 137.'],
-  ['404', 'UNKNOWN_SUB', 'The article has no such part; the response lists the valid ones.'],
-  ['404', 'UNKNOWN_DIVISION', 'Division is not suits, appeals or applications.'],
-  ['404', 'NOT_FOUND', 'Unknown API endpoint or page.'],
+  ['400', 'INVALID_PARAM', 'Unknown, empty, repeated, too long or malformed parameter, or invalid URL encoding.'],
+  ['404', 'NOT_FOUND', 'Unknown type, status, slug or endpoint. Unknown types and statuses list the valid ones.'],
   ['429', 'RATE_LIMITED', 'More than 100 requests per 15 minutes from one IP on a server instance.'],
+];
+
+// Our fields, and the RBI wording they stand for.
+export const FIELD_NOTES = [
+  ['status', 'Ours. For operators it follows the RBI table the row is in. For applications it follows RBI\'s remark.'],
+  ['type', 'Ours, for authorised rows only. RBI does not group the other rows by system.'],
+  ['systems', 'RBI\'s text and date. RBI often prints one date for several systems; it is repeated on each. A null date means RBI prints none.'],
+  ['status_label', 'The heading of RBI\'s own column, such as "Cancelled on". Null for authorised rows.'],
+  ['status_text', 'What RBI writes in that column, usually a date.'],
+  ['also_in_other_list', 'How many rows of the other list match the same q.'],
+  ['left_out', 'With type: how many matching rows have no type because they are not authorised.'],
+  ['name_marks', 'RBI\'s meaning of Ω or * beside a name. Present only when a returned name has one.'],
+  ['validity_note', 'Present only when a validity date printed by RBI has passed.'],
+];
+
+export const SHORT_FORMS = [
+  ['PA-O', 'Payment Aggregator- Online'],
+  ['PA-P', 'Payment Aggregator- Physical'],
+  ['PA-CB- I', 'Payment Aggregator- Cross Border facilitating Inward transaction'],
+  ['PA-CB- O', 'Payment Aggregator- Cross Border facilitating Outward transaction'],
+  ['PA- CB- I & O', 'Payment Aggregator- Cross Border facilitating Inward & Outward transaction'],
 ];

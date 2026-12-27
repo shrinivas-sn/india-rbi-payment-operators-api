@@ -3,17 +3,17 @@ import CodeSnippet from '../components/CodeSnippet';
 import JsonViewer from '../components/JsonViewer';
 
 const PRESETS = [
-  ['Deadline, article 54', '/v1/deadline?article=54&start=2025-03-10'],
-  ['Civil appeal to High Court', '/v1/deadline?article=116&sub=a&start=2025-01-01'],
-  ['Search: money lent', '/v1/search?q=money+lent'],
-  ['Article 65', '/v1/articles/65'],
-  ['All appeals', '/v1/articles?division=appeals'],
+  ['Find a company', '/v1/operators?q=razorpay'],
+  ['One company', '/v1/operators/paytm-payments-services-limited'],
+  ['Revoked', '/v1/operators?status=revoked'],
+  ['Applications in principle', '/v1/applications?status=in_principle'],
+  ['Types', '/v1/types'],
   ['Source and caveats', '/v1/meta'],
 ];
 
 export default function PlaygroundPage({ origin }) {
-  const [path, setPath] = useState('/v1/search?q=specific+performance');
-  const [lastPath, setLastPath] = useState('/v1/search?q=specific+performance');
+  const [path, setPath] = useState('/v1/operators?q=razorpay');
+  const [lastPath, setLastPath] = useState('/v1/operators?q=razorpay');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   const [response, setResponse] = useState(null);

@@ -22,3 +22,13 @@ Done: `backend/src/service.js`, `backend/src/app.js`, `backend/test/api.test.js`
 - Plan conflict: `/v1/meta` "returns data/meta.json", but answers may carry no link. The route leaves the addresses out.
 
 Next: step 3, portal pages, `api.json`, `README.md`.
+
+## 3. Portal (27/12/2026)
+
+Done: all pages, three guides, `about.json`, favicon, share image, `api.json`, `README.md`. Screenshots at 1280 and 390 looked at; status column moved first and field names kept on one line for phones.
+
+- `sync-identity.js`: OK 1 projects. `manifest.js validate`: valid.
+- All sample requests answered 200 on port 4107.
+- The generated About list holds two sister APIs that are not live yet (404): India RBI Policy Rates, India Small Savings Rates. The sync script adds every project folder.
+
+Next: step 4, the checks table in `swarm/BUILDER.md`.

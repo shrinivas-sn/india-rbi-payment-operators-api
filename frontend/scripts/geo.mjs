@@ -13,7 +13,7 @@ export function buildLlmsTxt(siteUrl) {
   const lines = [
     `# ${SITE_NAME}`,
     '',
-    `> Free, keyless JSON REST API for the 137 articles of the Schedule to India's Limitation Act, 1963, with search and a deadline estimate. Not legal advice.`,
+    `> Free, keyless JSON REST API for the payment companies authorised by the Reserve Bank of India, and the status of payment aggregator applications. A dated copy; not run by RBI. Not being listed does not prove a company is unauthorised.`,
     '',
     `Base URL: ${siteUrl}`,
     `Attribution: ${ATTRIBUTION}`,
@@ -74,7 +74,7 @@ export function buildOpenApiSpec(siteUrl) {
     info: {
       title: SITE_NAME,
       version: '1.0.0',
-      description: "Keyless REST API over the Schedule to the Limitation Act, 1963. Not legal advice.",
+      description: 'Keyless REST API over two Reserve Bank of India lists: authorised payment system operators and payment aggregator applications. Not run by RBI.',
       contact: {
         name: IDENTITY.person.name,
         url: `${siteUrl}/about#contact`,

@@ -1,5 +1,5 @@
 import CodeSnippet from '../components/CodeSnippet';
-import { API_ENDPOINTS, ERROR_CODES } from '../content/apiReference';
+import { API_ENDPOINTS, ERROR_CODES, FIELD_NOTES, SHORT_FORMS } from '../content/apiReference';
 
 export default function DocsPage({ origin }) {
   return (
@@ -31,6 +31,50 @@ export default function DocsPage({ origin }) {
       ))}
 
       <section className="block">
+        <h2>Fields to know</h2>
+        <div className="table-scroll" role="region" aria-label="Fields to know" tabIndex={0}>
+          <table className="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Field</th>
+                <th scope="col">Meaning</th>
+              </tr>
+            </thead>
+            <tbody>
+              {FIELD_NOTES.map(([field, meaning]) => (
+                <tr key={field}>
+                  <td className="nowrap"><code>{field}</code></td>
+                  <td>{meaning}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section className="block">
+        <h2>Short forms in the systems text</h2>
+        <div className="table-scroll" role="region" aria-label="Short forms" tabIndex={0}>
+          <table className="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Short form</th>
+                <th scope="col">RBI's explanation</th>
+              </tr>
+            </thead>
+            <tbody>
+              {SHORT_FORMS.map(([form, meaning]) => (
+                <tr key={form}>
+                  <td className="nowrap">{form}</td>
+                  <td>{meaning}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section className="block">
         <h2>Error codes</h2>
         <div className="table-scroll" role="region" aria-label="Error codes" tabIndex={0}>
           <table className="data-table">
@@ -45,7 +89,7 @@ export default function DocsPage({ origin }) {
               {ERROR_CODES.map(([status, code, meaning]) => (
                 <tr key={code}>
                   <td>{status}</td>
-                  <td><code>{code}</code></td>
+                  <td className="nowrap"><code>{code}</code></td>
                   <td>{meaning}</td>
                 </tr>
               ))}

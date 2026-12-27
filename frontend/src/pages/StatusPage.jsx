@@ -1,48 +1,65 @@
 import snapshot from '../generated/snapshot.json';
-import { SOURCE_URL } from '../content/site';
+
+const words = (status) => status.replaceAll('_', ' ');
+
+function CountTable({ label, head, rows }) {
+  return (
+    <div className="table-scroll" role="region" aria-label={label} tabIndex={0}>
+      <table className="data-table">
+        <thead>
+          <tr>
+            {head.map((h, i) => <th key={h} scope="col" className={i === head.length - 1 ? 'num' : undefined}>{h}</th>)}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((row) => (
+            <tr key={row[0]}>
+              {row.map((cell, i) => <td key={head[i]} className={i === row.length - 1 ? 'num' : undefined}>{cell}</td>)}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
 
 export default function StatusPage() {
-  const { meta, parts, amendments } = snapshot;
+  const { counts, fetched, tables, marks, caveats } = snapshot;
   return (
     <div className="wrap section">
       <div>
         <h1>Status &amp; coverage</h1>
         <p>
-          {meta.counts.articles} articles, {meta.counts.entries} separate periods (some articles have parts). Read on{' '}
-          <strong>{meta.latest_fetched_at}</strong> from the{' '}
-          <a href={SOURCE_URL} target="_blank" rel="noopener noreferrer">High Court of Tripura copy of the Act</a>.
+          Both lists were read from the Reserve Bank of India website on <strong>{fetched}</strong>. The operators list is
+          dated 2026-12-21 and the applications list 2026-12-16.
         </p>
       </div>
-      <div className="table-scroll" role="region" aria-label="Parts of the Schedule" tabIndex={0}>
-        <table className="data-table">
-          <thead>
-            <tr>
-              <th scope="col">Division</th>
-              <th scope="col">Part</th>
-              <th scope="col">Articles</th>
-            </tr>
-          </thead>
-          <tbody>
-            {parts.map((p) => (
-              <tr key={p.from}>
-                <td>{p.division}</td>
-                <td>{p.part || 'No parts'}</td>
-                <td className="nowrap">{p.from} to {p.to}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
       <section>
-        <h2>Amendments footnoted in the source</h2>
+        <h2>Operators: {counts.operators} rows</h2>
+        <CountTable
+          label="Operators by status"
+          head={['Status', 'Rows']}
+          rows={Object.entries(counts.operators_by_status).map(([s, n]) => [words(s), n])}
+        />
+        <h2>Aggregator applications: {counts.applications} rows</h2>
+        <CountTable
+          label="Applications by status"
+          head={['Status', 'Rows']}
+          rows={Object.entries(counts.applications_by_status).map(([s, n]) => [words(s), n])}
+        />
+        <h2>What each application table is</h2>
+        <CountTable
+          label="Application tables"
+          head={['Table', "RBI's heading", 'Rows']}
+          rows={tables.map((t) => [t.table, t.heading, t.count])}
+        />
+        <h2>Marks beside names</h2>
         <ul className="plain">
-          {amendments.map((a) => (
-            <li key={a.article}>Article {a.article}: {a.notes.join(' ')}</li>
-          ))}
+          {Object.entries(marks).map(([mark, meaning]) => <li key={mark}>{mark} {meaning}</li>)}
         </ul>
         <h2>Known gaps</h2>
         <ul className="plain">
-          {meta.caveats.map((c) => <li key={c}>{c}</li>)}
+          {caveats.map((c) => <li key={c}>{c}</li>)}
         </ul>
       </section>
     </div>

@@ -1,30 +1,32 @@
 # India RBI Payment Operators API
 
-Free, keyless REST API for the 137 articles of the Schedule to India's Limitation Act, 1963: what each covers, the period, and the event that starts it. Deadlines are estimates, **not legal advice**.
+Free, keyless REST API for what two Reserve Bank of India lists say about a payment company: whether it is on the list of authorised payment systems, for which system and since when, and where its payment aggregator application stands. An independent project, not run by RBI.
 
 ```bash
-curl "https://india-rbi-payment-operators-api.vercel.app/v1/search?q=money+lent"
-curl "https://india-rbi-payment-operators-api.vercel.app/v1/articles/116"
-curl "https://india-rbi-payment-operators-api.vercel.app/v1/deadline?article=54&start=2025-03-10"
+curl "https://india-rbi-payment-operators-api.vercel.app/v1/operators?q=one97"
+curl "https://india-rbi-payment-operators-api.vercel.app/v1/operators/paytm-payments-services-limited"
+curl "https://india-rbi-payment-operators-api.vercel.app/v1/applications?q=mpurse"
 ```
 
 | Route | Returns |
 |---|---|
-| `GET /v1/articles` | Articles; `division`, `limit`, `offset` |
-| `GET /v1/articles/{n}` | One article |
-| `GET /v1/search?q=` | Matching periods |
-| `GET /v1/deadline?article=&start=&sub=` | Estimated last day with warnings |
-| `GET /v1/meta` | Source, licence, caveats |
+| `GET /v1/operators` | Companies on the authorised list, including revoked, ceased, surrendered and cancelled ones; `q`, `type`, `status`, `limit`, `offset` |
+| `GET /v1/operators/{slug}` | Every row with this slug |
+| `GET /v1/applications` | Payment aggregator applications; `q`, `status`, `limit`, `offset` |
+| `GET /v1/types` | The 14 kinds of payment system |
+| `GET /v1/meta` | Source, dates, counts, caveats |
 
 No key. CORS `*`. 100 requests per 15 minutes per IP on each server instance.
 
+**Not being listed does not prove a company is unauthorised, and being listed does not prove it is safe.** An application, even with in-principle approval, is not a final authorisation.
+
 ## Source and licence
 
-The Limitation Act, 1963, from the [High Court of Tripura copy](https://www.thc.nic.in/Central%20Governmental%20Acts/Limitation%20Act,%202019.pdf). The Act is reproduced with original commentary (`plain_note`) under section 52(1)(q)(ii) of the Copyright Act, 1957. Code is under `LICENSE`.
+Reserve Bank of India: list of authorised payment systems (dated 21/12/2026) and status of applications from payment aggregators (as on 16/12/2026), read on 26/12/2026. RBI material, reproduced accurately with acknowledgement under the RBI website disclaimer. The fields `slug`, `status` and `type` are ours. Code is under `LICENSE`.
 
 ## Not provided
 
-Sections of the Act, state amendments, periods under special laws, court holidays and case law.
+Applications for prepaid instruments and "other" applications, RBI's footnotes (except the meaning of Ω and * beside names), office addresses, search by brand name, banks, UPI apps, and any view on whether a company is safe.
 
 ## Run
 
@@ -36,5 +38,5 @@ npm install && npm test && npm start
 ## Built by
 
 Built and maintained by [Shrinivas Nemagoudar](https://www.shrinivasn.com/) ([GitHub](https://github.com/shrinivas-sn)). Why this API exists, and how to report a bug, a data error or a feature request: [About page](https://india-rbi-payment-operators-api.vercel.app/about).
-More free India data APIs by Shrinivas Nemagoudar: [34 more on the About page](https://india-rbi-payment-operators-api.vercel.app/about#more-apis).
+More free India data APIs by Shrinivas Nemagoudar: [37 more on the About page](https://india-rbi-payment-operators-api.vercel.app/about#more-apis).
 <!-- identity:end -->

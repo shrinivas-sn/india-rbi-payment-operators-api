@@ -24,7 +24,7 @@ const html = `<!doctype html>
         margin: 0;
         width: 1200px;
         height: 630px;
-        background: #1d4f91;
+        background: #8f3d14;
         color: #fff;
         font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
         display: flex;
@@ -41,11 +41,11 @@ const html = `<!doctype html>
   <body>
     <div>
       <h1>India RBI Payment Operators API</h1>
-      <p>The Schedule to the Limitation Act, 1963 as JSON: what each article covers, the period, and when time starts.</p>
+      <p>Payment companies authorised by the Reserve Bank of India, and where aggregator applications stand, as JSON.</p>
       <p>Free, no key needed.</p>
     </div>
     <div class="footer">
-      <span>GET /v1/articles · /v1/search · /v1/deadline</span>
+      <span>GET /v1/operators · /v1/applications · /v1/types</span>
       <span>india-rbi-payment-operators-api.vercel.app</span>
     </div>
   </body>
