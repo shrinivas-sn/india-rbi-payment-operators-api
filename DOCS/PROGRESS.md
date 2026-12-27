@@ -11,3 +11,14 @@ Done: `ingest/build-data.mjs`, `data/*.json`, `test/data.test.js`.
 - Found: Paytm's offline and cross-border authorisation was reported on 17/12/2025, but RBI prints one date (26.11.2025) for all three systems. Added as a caveat.
 
 Next: step 2, `backend/src/service.js` and `app.js`.
+
+## 2. API (27/12/2026)
+
+Done: `backend/src/service.js`, `backend/src/app.js`, `backend/test/api.test.js`. The four example answers of the plan are copied to `backend/test/examples.json` and compared exactly.
+
+- `npm test`: pass 18, fail 0.
+- Found by a test: RBI types Ω as two different characters. Both are now recognised.
+- Added to answers only when they apply: `name_marks` (RBI's meaning of Ω and *), `validity_note` (printed validity date has passed), `left_out_reason`.
+- Plan conflict: `/v1/meta` "returns data/meta.json", but answers may carry no link. The route leaves the addresses out.
+
+Next: step 3, portal pages, `api.json`, `README.md`.

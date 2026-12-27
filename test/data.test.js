@@ -61,7 +61,7 @@ test('no duplicate rows, no empty required field, and only authorised rows have 
 });
 
 test('every mark beside a name is explained', () => {
-  const marks = new Set([...operators, ...applications].flatMap((r) => r.name.match(/[Ω*#]/g) ?? []));
+  const marks = new Set([...operators, ...applications].flatMap((r) => r.name.normalize('NFC').match(/[^\p{ASCII}–]|[*#]/gu) ?? []));
   assert.deepEqual([...marks].sort(), Object.keys(meta.name_marks).sort());
 });
 

@@ -1,0 +1,178 @@
+{
+  "/v1/operators?q=one97": {
+    "success": true,
+    "data": [
+      {
+        "slug": "one97-communications-ltd",
+        "name": "One97 Communications Ltd.",
+        "status": "cancelled",
+        "type": null,
+        "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled as per regulatory requirement.",
+        "number": 2,
+        "systems": [
+          {
+            "system": "Mobile based Prepaid Payment Instruments m- Wallet known as ‘Paytm wallet’",
+            "authorisationDate": null,
+            "validity": null
+          }
+        ],
+        "status_label": "Cancelled on",
+        "status_text": "25.07.2017",
+        "remarks": "The entity has transferred its PPI business (Paytm wallet) to Paytm Payments Bank Limited (PPBL) as permitted by RBI."
+      }
+    ],
+    "meta": {
+      "count": 1,
+      "total": 1,
+      "limit": 50,
+      "offset": 0,
+      "also_in_other_list": 0,
+      "note": "Prepaid and \"other\" applications are not included. Banks need no aggregator authorisation. UPI apps are on a separate NPCI list. Not being listed here does not prove a company is unauthorised, and being listed does not prove it is safe.",
+      "attribution": "Reserve Bank of India, list of authorised payment systems (21/12/2026) and status of aggregator applications (16/12/2026)",
+      "latest_fetched_at": "2026-12-26"
+    }
+  },
+  "/v1/operators/paytm-payments-services-limited": {
+    "success": true,
+    "data": [
+      {
+        "slug": "paytm-payments-services-limited",
+        "name": "Paytm Payments Services Limited",
+        "status": "authorised",
+        "type": "pa",
+        "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+        "number": 48,
+        "systems": [
+          {
+            "system": "PA-O",
+            "authorisationDate": "26.11.2025",
+            "validity": null
+          },
+          {
+            "system": "PA-P",
+            "authorisationDate": "26.11.2025",
+            "validity": null
+          },
+          {
+            "system": "PA-CB- I & O",
+            "authorisationDate": "26.11.2025",
+            "validity": null
+          }
+        ],
+        "status_label": null,
+        "status_text": null,
+        "remarks": null
+      }
+    ],
+    "meta": {
+      "count": 1,
+      "note": "Prepaid and \"other\" applications are not included. Banks need no aggregator authorisation. UPI apps are on a separate NPCI list. Not being listed here does not prove a company is unauthorised, and being listed does not prove it is safe.",
+      "attribution": "Reserve Bank of India, list of authorised payment systems (21/12/2026) and status of aggregator applications (16/12/2026)",
+      "latest_fetched_at": "2026-12-26"
+    }
+  },
+  "/v1/applications?q=mpurse": {
+    "success": true,
+    "data": [
+      {
+        "slug": "mpurse-services-private-limited",
+        "name": "Mpurse Services Private Limited",
+        "table": "A",
+        "status": "in_principle",
+        "remarks": "In-Principle Authorisation Granted",
+        "applicant_type": null,
+        "number": 1
+      }
+    ],
+    "meta": {
+      "count": 1,
+      "total": 1,
+      "limit": 50,
+      "offset": 0,
+      "also_in_other_list": 2,
+      "note": "An application, including one with in-principle approval, is not a final authorisation. Returned, refused or withdrawn applications are not authorisations. Prepaid and \"other\" applications are not included. Banks need no aggregator authorisation. UPI apps are on a separate NPCI list. Not being listed here does not prove a company is unauthorised, and being listed does not prove it is safe.",
+      "attribution": "Reserve Bank of India, list of authorised payment systems (21/12/2026) and status of aggregator applications (16/12/2026)",
+      "latest_fetched_at": "2026-12-26"
+    }
+  },
+  "/v1/types": {
+    "success": true,
+    "data": [
+      {
+        "type": "fmi",
+        "category": "Financial Market Infrastructure",
+        "count": 1
+      },
+      {
+        "type": "ccp",
+        "category": "Central Counter Parties",
+        "count": 1
+      },
+      {
+        "type": "retail",
+        "category": "Retail Payments Organisation",
+        "count": 1
+      },
+      {
+        "type": "mobile-net-banking",
+        "category": "Interoperable Mobile and Net Banking",
+        "count": 1
+      },
+      {
+        "type": "bbpcu",
+        "category": "Bharat Bill Payment Central Unit (BBPCU)",
+        "count": 1
+      },
+      {
+        "type": "bbpou",
+        "category": "Bharat Bill Payment Operating Units (BBPOUs)",
+        "count": 10
+      },
+      {
+        "type": "cards",
+        "category": "Cards Payment Networks",
+        "count": 5
+      },
+      {
+        "type": "cross-border",
+        "category": "Cross border Money Transfer – in-bound only",
+        "count": 6
+      },
+      {
+        "type": "atm",
+        "category": "ATM Networks",
+        "count": 5
+      },
+      {
+        "type": "ppi",
+        "category": "Prepaid Payment Instruments",
+        "count": 52
+      },
+      {
+        "type": "pa",
+        "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+        "count": 72
+      },
+      {
+        "type": "white-label-atm",
+        "category": "White Label ATM Operators",
+        "count": 5
+      },
+      {
+        "type": "imt",
+        "category": "Instant Money Transfer",
+        "count": 1
+      },
+      {
+        "type": "treds",
+        "category": "Trade Receivables Discounting System (TReDS)",
+        "count": 4
+      }
+    ],
+    "meta": {
+      "count": 14,
+      "attribution": "Reserve Bank of India, list of authorised payment systems (21/12/2026) and status of aggregator applications (16/12/2026)",
+      "latest_fetched_at": "2026-12-26"
+    }
+  }
+}
