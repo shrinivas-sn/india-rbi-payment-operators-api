@@ -1,0 +1,1388 @@
+[
+  {
+    "slug": "mpurse-services-private-limited",
+    "name": "Mpurse Services Private Limited",
+    "table": "A",
+    "status": "in_principle",
+    "remarks": "In-Principle Authorisation Granted",
+    "applicant_type": null,
+    "number": 1
+  },
+  {
+    "slug": "paymate-india-limited",
+    "name": "Paymate India Limited",
+    "table": "A",
+    "status": "in_principle",
+    "remarks": "In-Principle Authorisation Granted",
+    "applicant_type": null,
+    "number": 2
+  },
+  {
+    "slug": "freecharge-payment-technologies-private-limited",
+    "name": "Freecharge Payment Technologies Private Limited",
+    "table": "A",
+    "status": "in_principle",
+    "remarks": "In-Principle Authorisation Granted",
+    "applicant_type": null,
+    "number": 3
+  },
+  {
+    "slug": "aditya-birla-capital-digital-limited",
+    "name": "Aditya Birla Capital Digital Limited",
+    "table": "B",
+    "status": "in_principle",
+    "remarks": "In-Principle Authorisation Granted",
+    "applicant_type": null,
+    "number": 1
+  },
+  {
+    "slug": "appnit-technologies-private-limited",
+    "name": "Appnit Technologies Private Limited",
+    "table": "B",
+    "status": "in_principle",
+    "remarks": "In-Principle Authorisation Granted",
+    "applicant_type": null,
+    "number": 2
+  },
+  {
+    "slug": "electronic-payment-and-services-private-limited",
+    "name": "Electronic Payment and Services Private Limited",
+    "table": "B",
+    "status": "in_principle",
+    "remarks": "In-Principle Authorisation Granted",
+    "applicant_type": null,
+    "number": 3
+  },
+  {
+    "slug": "euronet-services-india-private-limited",
+    "name": "Euronet Services India Private Limited",
+    "table": "B",
+    "status": "in_principle",
+    "remarks": "In-Principle Authorisation Granted",
+    "applicant_type": null,
+    "number": 4
+  },
+  {
+    "slug": "irctc-payments-limited",
+    "name": "IRCTC Payments Limited",
+    "table": "B",
+    "status": "in_principle",
+    "remarks": "In-Principle Authorisation Granted",
+    "applicant_type": null,
+    "number": 5
+  },
+  {
+    "slug": "navi-payment-technologies-private-limited",
+    "name": "Navi Payment Technologies Private Limited",
+    "table": "B",
+    "status": "in_principle",
+    "remarks": "In-Principle Authorisation Granted",
+    "applicant_type": null,
+    "number": 6
+  },
+  {
+    "slug": "nium-india-private-limited",
+    "name": "Nium India Private Limited",
+    "table": "B",
+    "status": "in_principle",
+    "remarks": "In-Principle Authorisation Granted",
+    "applicant_type": null,
+    "number": 7
+  },
+  {
+    "slug": "samvriddhi-inclusive-growth-network-private-limited",
+    "name": "Samvriddhi Inclusive Growth Network Private Limited",
+    "table": "B",
+    "status": "in_principle",
+    "remarks": "In-Principle Authorisation Granted",
+    "applicant_type": null,
+    "number": 8
+  },
+  {
+    "slug": "image-infosystems-private-limited",
+    "name": "Image Infosystems Private Limited",
+    "table": "B",
+    "status": "under_process",
+    "remarks": "Application Under Process",
+    "applicant_type": null,
+    "number": 9
+  },
+  {
+    "slug": "integra-micro-systems-private-limited",
+    "name": "Integra Micro Systems Private Limited",
+    "table": "B",
+    "status": "under_process",
+    "remarks": "Application Under Process",
+    "applicant_type": null,
+    "number": 10
+  },
+  {
+    "slug": "pay2ment-software-technologies-private-limited",
+    "name": "Pay2ment Software Technologies Private Limited",
+    "table": "B",
+    "status": "under_process",
+    "remarks": "Application Under Process",
+    "applicant_type": null,
+    "number": 11
+  },
+  {
+    "slug": "virtual-galaxy-infotech-limited",
+    "name": "Virtual Galaxy Infotech Limited",
+    "table": "B",
+    "status": "under_process",
+    "remarks": "Application Under Process",
+    "applicant_type": null,
+    "number": 12
+  },
+  {
+    "slug": "yudiz-solutions-limited",
+    "name": "Yudiz Solutions Limited",
+    "table": "B",
+    "status": "under_process",
+    "remarks": "Application Under Process",
+    "applicant_type": null,
+    "number": 13
+  },
+  {
+    "slug": "aggrepay-payments-solutions-private-limited",
+    "name": "Aggrepay Payments Solutions Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 08.02.2023",
+    "applicant_type": "Existing PA",
+    "number": 1
+  },
+  {
+    "slug": "akonto-payment-solutions-private-limited",
+    "name": "Akonto Payment Solutions Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 19.01.2023",
+    "applicant_type": "Existing PA",
+    "number": 2
+  },
+  {
+    "slug": "brokentusk-technologies-private-limited",
+    "name": "BrokenTusk Technologies Private Limited Ω",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 07.10.2022",
+    "applicant_type": "Existing PA",
+    "number": 3
+  },
+  {
+    "slug": "dinero-payment-services-private-limited",
+    "name": "Dinero Payment Services Private Limited",
+    "table": "C",
+    "status": "refused",
+    "remarks": "Application refused on April 18, 2023",
+    "applicant_type": "Existing PA",
+    "number": 4
+  },
+  {
+    "slug": "ezetap-mobile-solutions-private-limited",
+    "name": "Ezetap Mobile Solutions Private Limited Ω",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 10.10.2022",
+    "applicant_type": "Existing PA",
+    "number": 5
+  },
+  {
+    "slug": "flexmoney-technologies-private-limited",
+    "name": "Flexmoney Technologies Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 17.10.2022",
+    "applicant_type": "Existing PA",
+    "number": 6
+  },
+  {
+    "slug": "fonepaisa-payment-solutions-private-limited",
+    "name": "fonePaisa Payment Solutions Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 10.10.2022",
+    "applicant_type": "Existing PA",
+    "number": 7
+  },
+  {
+    "slug": "fss-grameenpay-private-limited",
+    "name": "FSS Grameenpay Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 02.02.2022",
+    "applicant_type": "Existing PA",
+    "number": 8
+  },
+  {
+    "slug": "global-payments-asia-pacific-india-private-limited",
+    "name": "Global Payments Asia-Pacific (India) Private Limited Ω",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 09.12.2026",
+    "applicant_type": "Existing PA",
+    "number": 9
+  },
+  {
+    "slug": "golden-legand-leasing-and-finance-limited",
+    "name": "Golden Legand Leasing and Finance Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 20.01.2023",
+    "applicant_type": "Existing PA",
+    "number": 10
+  },
+  {
+    "slug": "insonline-india-private-limited",
+    "name": "INSOnline India Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 28.02.2023",
+    "applicant_type": "Existing PA",
+    "number": 11
+  },
+  {
+    "slug": "instamojo-technologies-private-limited",
+    "name": "Instamojo Technologies Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 27.09.2023",
+    "applicant_type": "Existing PA",
+    "number": 12
+  },
+  {
+    "slug": "kopayments-private-limited",
+    "name": "Kopayments Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 29.12.2022",
+    "applicant_type": "Existing PA",
+    "number": 13
+  },
+  {
+    "slug": "letzpay-solution-private-limited",
+    "name": "Letzpay Solution Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 08.05.2023",
+    "applicant_type": "Existing PA",
+    "number": 14
+  },
+  {
+    "slug": "livquik-technology-india-private-limited",
+    "name": "LivQuik Technology (India) Private Limited Ω",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 16.11.2026",
+    "applicant_type": "Existing PA",
+    "number": 15
+  },
+  {
+    "slug": "marg-fintech-private-limited",
+    "name": "Marg Fintech Private Limited Ω",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 29.03.2023",
+    "applicant_type": "Existing PA",
+    "number": 16
+  },
+  {
+    "slug": "paygate-india-private-limited",
+    "name": "Paygate India Private Limited",
+    "table": "C",
+    "status": "refused",
+    "remarks": "Application refused on April 18, 2023",
+    "applicant_type": "Existing PA",
+    "number": 17
+  },
+  {
+    "slug": "paykun-payment-solutions-private-limited",
+    "name": "Paykun Payment Solutions Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 02.02.2022",
+    "applicant_type": "Existing PA",
+    "number": 18
+  },
+  {
+    "slug": "payswiff-solutions-private-limited",
+    "name": "Payswiff Solutions Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 19.10.2022",
+    "applicant_type": "Existing PA",
+    "number": 19
+  },
+  {
+    "slug": "senrysa-technologies-private-limited",
+    "name": "Senrysa Technologies Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 28.02.2023",
+    "applicant_type": "Existing PA",
+    "number": 20
+  },
+  {
+    "slug": "synergistic-financial-networks-private-limited",
+    "name": "Synergistic Financial Networks Private Limited Ω",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 07.10.2022",
+    "applicant_type": "Existing PA",
+    "number": 21
+  },
+  {
+    "slug": "tyche-payment-solutions-private-limited",
+    "name": "Tyche Payment Solutions Private Limited",
+    "table": "C",
+    "status": "refused",
+    "remarks": "Application refused on 17.03.2026",
+    "applicant_type": "Existing PA",
+    "number": 22
+  },
+  {
+    "slug": "unimoni-enterprise-solutions-private-limited",
+    "name": "Unimoni Enterprise Solutions Private Limited Ω",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 23.03.2026",
+    "applicant_type": "Existing PA",
+    "number": 23
+  },
+  {
+    "slug": "vmobo-mobile-private-limited",
+    "name": "Vmobo Mobile Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 08.12.2021",
+    "applicant_type": "Existing PA",
+    "number": 24
+  },
+  {
+    "slug": "volks-electronics-private-limited",
+    "name": "Volks Electronics Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 03.12.2021",
+    "applicant_type": "Existing PA",
+    "number": 25
+  },
+  {
+    "slug": "worldline-india-private-limited",
+    "name": "Worldline India Private Limited Ω",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 28.09.2022",
+    "applicant_type": "Existing PA",
+    "number": 26
+  },
+  {
+    "slug": "wunderbaked-technologies-private-limited",
+    "name": "Wunderbaked Technologies Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 20.01.2023",
+    "applicant_type": "Existing PA",
+    "number": 27
+  },
+  {
+    "slug": "zenex-e-commerce-private-limited",
+    "name": "Zenex E-Commerce Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 03.12.2021",
+    "applicant_type": "Existing PA",
+    "number": 28
+  },
+  {
+    "slug": "aceware-fintech-services-private-limited",
+    "name": "Aceware Fintech Services Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 29.11.2022",
+    "applicant_type": "New PA",
+    "number": 29
+  },
+  {
+    "slug": "adhishwar-nivesh-private-limited",
+    "name": "Adhishwar Nivesh Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 01.08.2025",
+    "applicant_type": "New PA",
+    "number": 30
+  },
+  {
+    "slug": "aditya-birla-capital-digital-limited",
+    "name": "Aditya Birla Capital Digital Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 15.04.2025",
+    "applicant_type": "New PA",
+    "number": 31
+  },
+  {
+    "slug": "agdp-fintech-private-limited",
+    "name": "AGDP Fintech Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 15.12.2021",
+    "applicant_type": "New PA",
+    "number": 32
+  },
+  {
+    "slug": "anoush-indo-pay-private-limited",
+    "name": "Anoush Indo Pay Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 23.07.2026",
+    "applicant_type": "New PA",
+    "number": 33
+  },
+  {
+    "slug": "apexpay-technologies-private-limited",
+    "name": "Apexpay Technologies Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 07.10.2022",
+    "applicant_type": "New PA",
+    "number": 34
+  },
+  {
+    "slug": "arm-commercial-services-private-limited",
+    "name": "ARM Commercial Services Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 24.04.2026",
+    "applicant_type": "New PA",
+    "number": 35
+  },
+  {
+    "slug": "asian-checkout-private-limited",
+    "name": "Asian Checkout Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 20.10.2022",
+    "applicant_type": "New PA",
+    "number": 36
+  },
+  {
+    "slug": "autope-payment-solutions-limited",
+    "name": "Autope Payment Solutions Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 13.01.2026",
+    "applicant_type": "New PA",
+    "number": 37
+  },
+  {
+    "slug": "bebuoy-infoservices-private-limited",
+    "name": "BeBuoy Infoservices Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 27.11.2020",
+    "applicant_type": "New PA",
+    "number": 38
+  },
+  {
+    "slug": "bny-finserv-private-limited",
+    "name": "BNY Finserv Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 12.08.2025",
+    "applicant_type": "New PA",
+    "number": 39
+  },
+  {
+    "slug": "bongdeal-india-private-limited",
+    "name": "Bongdeal India Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 10.11.2022",
+    "applicant_type": "New PA",
+    "number": 40
+  },
+  {
+    "slug": "cash-friend-fintech-private-limited",
+    "name": "Cash Friend Fintech Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 18.10.2023",
+    "applicant_type": "New PA",
+    "number": 41
+  },
+  {
+    "slug": "cgb-fintek-private-limited",
+    "name": "CGB Fintek Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 12.06.2024",
+    "applicant_type": "New PA",
+    "number": 42
+  },
+  {
+    "slug": "chaseout-payments-private-limited",
+    "name": "Chaseout Payments Private Limited",
+    "table": "C",
+    "status": "refused",
+    "remarks": "Application refused on 23.04.2026",
+    "applicant_type": "New PA",
+    "number": 43
+  },
+  {
+    "slug": "commonwealth-inclusive-growth-services-limited",
+    "name": "Commonwealth Inclusive Growth Services Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 07.10.2022",
+    "applicant_type": "New PA",
+    "number": 44
+  },
+  {
+    "slug": "digidios-payments-services-private",
+    "name": "Digidios Payments Services Private",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 11.08.2025",
+    "applicant_type": "New PA",
+    "number": 45
+  },
+  {
+    "slug": "ditya-finance-private-limited",
+    "name": "Ditya Finance Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 10.12.2021",
+    "applicant_type": "New PA",
+    "number": 46
+  },
+  {
+    "slug": "dugar-finance-investments-limited",
+    "name": "Dugar Finance & Investments Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 21.07.2025 and 02.02.2026",
+    "applicant_type": "New PA",
+    "number": 47
+  },
+  {
+    "slug": "e-meditek-global-private-limited",
+    "name": "E-Meditek Global Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 30.09.2022",
+    "applicant_type": "New PA",
+    "number": 48
+  },
+  {
+    "slug": "findi-india-private-limited",
+    "name": "Findi India Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 22.01.2026",
+    "applicant_type": "New PA",
+    "number": 49
+  },
+  {
+    "slug": "fintechdaddy-solutions-private-limited",
+    "name": "FintechDaddy Solutions Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 18.10.2023",
+    "applicant_type": "New PA",
+    "number": 50
+  },
+  {
+    "slug": "epaisa-services-private-limited",
+    "name": "ePaisa Services Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 27.07.2020",
+    "applicant_type": "New PA",
+    "number": 51
+  },
+  {
+    "slug": "eutro-agro-products-private-limited",
+    "name": "Eutro Agro Products Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 10.11.2022",
+    "applicant_type": "New PA",
+    "number": 52
+  },
+  {
+    "slug": "gokwik-commerce-solutions-private",
+    "name": "GoKwik Commerce Solutions Private",
+    "table": "C",
+    "status": "refused",
+    "remarks": "Application refused on 04.05.2026",
+    "applicant_type": "New PA",
+    "number": 53
+  },
+  {
+    "slug": "gonexa-instant-payment-private-limited",
+    "name": "Gonexa Instant Payment Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 21.11.2023",
+    "applicant_type": "New PA",
+    "number": 54
+  },
+  {
+    "slug": "hindon-mercantile-limited",
+    "name": "Hindon Mercantile Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 10.01.2023",
+    "applicant_type": "New PA",
+    "number": 55
+  },
+  {
+    "slug": "ikeda-limited",
+    "name": "Ikeda Limited Ω",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 16.03.2026",
+    "applicant_type": "New PA",
+    "number": 56
+  },
+  {
+    "slug": "incashme-mobile-wallet-service-private-limited",
+    "name": "InCashMe Mobile Wallet Service Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 30.05.2022",
+    "applicant_type": "New PA",
+    "number": 57
+  },
+  {
+    "slug": "indian-railway-catering-and-tourism-corporation-limited",
+    "name": "Indian Railway Catering and Tourism Corporation Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 26.02.2021",
+    "applicant_type": "New PA",
+    "number": 58
+  },
+  {
+    "slug": "ippopay-technologies-private-limited",
+    "name": "Ippopay Technologies Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 13.02.2023",
+    "applicant_type": "New PA",
+    "number": 59
+  },
+  {
+    "slug": "iserveu-technology-private-limited",
+    "name": "Iserveu Technology Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 23.09.2021",
+    "applicant_type": "New PA",
+    "number": 60
+  },
+  {
+    "slug": "kashind-financiers-limited",
+    "name": "Kashind Financiers Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 10.12.2021",
+    "applicant_type": "New PA",
+    "number": 61
+  },
+  {
+    "slug": "kedarpay-solutions-private-limited",
+    "name": "Kedarpay Solutions Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 12.01.2023",
+    "applicant_type": "New PA",
+    "number": 62
+  },
+  {
+    "slug": "kgc-infotech-private-limited",
+    "name": "KGC Infotech Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 13.08.2025",
+    "applicant_type": "New PA",
+    "number": 63
+  },
+  {
+    "slug": "kredx-platform-private-limited",
+    "name": "Kredx Platform Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 07.12.2022",
+    "applicant_type": "New PA",
+    "number": 64
+  },
+  {
+    "slug": "letzpay-solution-private-limited",
+    "name": "Letzpay Solution Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 20.08.2025",
+    "applicant_type": "New PA",
+    "number": 65
+  },
+  {
+    "slug": "mewt-account-private-limited",
+    "name": "Mewt Account Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 03.04.2025",
+    "applicant_type": "New PA",
+    "number": 66
+  },
+  {
+    "slug": "minions-ventures-private-limited",
+    "name": "Minions Ventures Private Limited Ω",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 18.02.2025",
+    "applicant_type": "New PA",
+    "number": 67
+  },
+  {
+    "slug": "mufinpay-payment-solution-private-limited",
+    "name": "Mufinpay Payment Solution Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 04.07.2025",
+    "applicant_type": "New PA",
+    "number": 68
+  },
+  {
+    "slug": "myswadeshi-product-private-limited",
+    "name": "MySwadeshi Product Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 11.12.2023",
+    "applicant_type": "New PA",
+    "number": 69
+  },
+  {
+    "slug": "naffa-innovations-private-limited",
+    "name": "Naffa Innovations Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 13.10.2021",
+    "applicant_type": "New PA",
+    "number": 70
+  },
+  {
+    "slug": "nearby-technologies-private-limited",
+    "name": "Nearby Technologies Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 26.07.2022",
+    "applicant_type": "New PA",
+    "number": 71
+  },
+  {
+    "slug": "newbazaar-technologies-private-limited",
+    "name": "Newbazaar Technologies Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 10.10.2022",
+    "applicant_type": "New PA",
+    "number": 72
+  },
+  {
+    "slug": "ola-financial-services-private-limited",
+    "name": "Ola Financial Services Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 28.09.2022",
+    "applicant_type": "New PA",
+    "number": 73
+  },
+  {
+    "slug": "otropay-india-private-limited",
+    "name": "Otropay India Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 20.11.2025 and 26.11.2026",
+    "applicant_type": "New PA",
+    "number": 74
+  },
+  {
+    "slug": "pay2ment-software-technologies-private-limited",
+    "name": "Pay2ment Software Technologies Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 14.06.2024, 14.01.2025 and 24.06.2026",
+    "applicant_type": "New PA",
+    "number": 75
+  },
+  {
+    "slug": "paygator-fintech-private-limited",
+    "name": "Paygator Fintech Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 30.01.2024",
+    "applicant_type": "New PA",
+    "number": 76
+  },
+  {
+    "slug": "paygoal-business-solutions-private",
+    "name": "Paygoal Business Solutions Private Ω",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 08.07.2024",
+    "applicant_type": "New PA",
+    "number": 77
+  },
+  {
+    "slug": "paygrex-technologies-private-limited",
+    "name": "Paygrex Technologies Private Limited Ω",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 08.12.2025",
+    "applicant_type": "New PA",
+    "number": 78
+  },
+  {
+    "slug": "pay-point-india-network-private-limited",
+    "name": "Pay Point India Network Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 28.10.2022",
+    "applicant_type": "New PA",
+    "number": 79
+  },
+  {
+    "slug": "paytekk-india-private-limited",
+    "name": "Paytekk India Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 14.10.2022",
+    "applicant_type": "New PA",
+    "number": 80
+  },
+  {
+    "slug": "paytel-financial-technologies-private-limited",
+    "name": "Paytel Financial Technologies Private Limited Ω",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 31.10.2023",
+    "applicant_type": "New PA",
+    "number": 81
+  },
+  {
+    "slug": "prevxee-e-commerce-india-private-limited",
+    "name": "Prevxee E-commerce (India) Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 10.11.2022",
+    "applicant_type": "New PA",
+    "number": 82
+  },
+  {
+    "slug": "quicktouch-technologies-limited",
+    "name": "Quicktouch Technologies Limited",
+    "table": "C",
+    "status": "refused",
+    "remarks": "Application refused on 11.03.2026",
+    "applicant_type": "New PA",
+    "number": 83
+  },
+  {
+    "slug": "radiant-cash-management-services",
+    "name": "Radiant Cash Management Services",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 02.04.2026",
+    "applicant_type": "New PA",
+    "number": 84
+  },
+  {
+    "slug": "rapyd-aggregator-network-india-private-limited",
+    "name": "Rapyd Aggregator Network India Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 29.09.2021",
+    "applicant_type": "New PA",
+    "number": 85
+  },
+  {
+    "slug": "rupifi-technology-solutions-private-limited",
+    "name": "Rupifi Technology Solutions Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 10.11.2022",
+    "applicant_type": "New PA",
+    "number": 86
+  },
+  {
+    "slug": "s2-payments-and-tech-solutions-private-limited",
+    "name": "S2 Payments and Tech Solutions Private Limited",
+    "table": "C",
+    "status": "refused",
+    "remarks": "Application refused on 27.06.2025",
+    "applicant_type": "New PA",
+    "number": 87
+  },
+  {
+    "slug": "safee-peee-india-private-limited",
+    "name": "Safee Peee India Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 10.11.2022",
+    "applicant_type": "New PA",
+    "number": 88
+  },
+  {
+    "slug": "safexpay-payments-aggregator-private-limited",
+    "name": "Safexpay Payments Aggregator Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 22.11.2021",
+    "applicant_type": "New PA",
+    "number": 89
+  },
+  {
+    "slug": "sambhavpay-payments-solutions-private-limited",
+    "name": "Sambhavpay Payments Solutions Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 27.04.2023",
+    "applicant_type": "New PA",
+    "number": 90
+  },
+  {
+    "slug": "samvriddhi-inclusive-growth-network-private-limited",
+    "name": "Samvriddhi Inclusive Growth Network Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 01.07.2026",
+    "applicant_type": "New PA",
+    "number": 91
+  },
+  {
+    "slug": "skilworth-technologies-private-limited",
+    "name": "Skilworth Technologies Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 26.09.2022",
+    "applicant_type": "New PA",
+    "number": 92
+  },
+  {
+    "slug": "smart-payment-solutions-private-limited",
+    "name": "Smart Payment Solutions Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 14.10.2025",
+    "applicant_type": "New PA",
+    "number": 93
+  },
+  {
+    "slug": "spay-fintech-private-limited",
+    "name": "Spay Fintech Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 14.08.2023",
+    "applicant_type": "New PA",
+    "number": 94
+  },
+  {
+    "slug": "touras-india-private-limited",
+    "name": "Touras India Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 22.07.2026",
+    "applicant_type": "New PA",
+    "number": 95
+  },
+  {
+    "slug": "twid-rewards-global-private-limited",
+    "name": "Twid Rewards Global Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 07.12.2022",
+    "applicant_type": "New PA",
+    "number": 96
+  },
+  {
+    "slug": "virtual-galaxy-infotech-limited",
+    "name": "Virtual Galaxy Infotech Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 03.06.2026",
+    "applicant_type": "New PA",
+    "number": 97
+  },
+  {
+    "slug": "virtual-galaxy-infotech-private-limited",
+    "name": "Virtual Galaxy Infotech Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 28.12.2020",
+    "applicant_type": "New PA",
+    "number": 98
+  },
+  {
+    "slug": "v-vang-solutions-private-limited",
+    "name": "V. Vang Solutions Private limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 15.05.2024",
+    "applicant_type": "New PA",
+    "number": 99
+  },
+  {
+    "slug": "wasfa-technology-private-limited",
+    "name": "Wasfa Technology Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 13.09.2023",
+    "applicant_type": "New PA",
+    "number": 100
+  },
+  {
+    "slug": "yalamanchili-software-exports-private-limited",
+    "name": "Yalamanchili Software Exports Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 29.08.2022",
+    "applicant_type": "New PA",
+    "number": 101
+  },
+  {
+    "slug": "zhudao-infotech-private-limited",
+    "name": "Zhudao Infotech Private Limited",
+    "table": "C",
+    "status": "returned",
+    "remarks": "Application returned on 06.01.2023",
+    "applicant_type": "New PA",
+    "number": 102
+  },
+  {
+    "slug": "paypal-payments-private-limited",
+    "name": "PayPal Payments Private Limited",
+    "table": "D",
+    "status": "in_principle",
+    "remarks": "In-Principle Authorisation Granted",
+    "applicant_type": null,
+    "number": 1
+  },
+  {
+    "slug": "nium-india-private-limited",
+    "name": "Nium India Private Limited",
+    "table": "D",
+    "status": "under_process",
+    "remarks": "Application under process",
+    "applicant_type": null,
+    "number": 2
+  },
+  {
+    "slug": "payoneer-india-private-limited",
+    "name": "Payoneer India Private Limited",
+    "table": "E",
+    "status": "in_principle",
+    "remarks": "In-Principle Authorisation Granted",
+    "applicant_type": null,
+    "number": 1
+  },
+  {
+    "slug": "paymate-india-limited",
+    "name": "Paymate India Limited",
+    "table": "E",
+    "status": "under_process",
+    "remarks": "Application under process",
+    "applicant_type": null,
+    "number": 2
+  },
+  {
+    "slug": "adhishwar-nivesh-private-limited",
+    "name": "Adhishwar Nivesh Private Limited",
+    "table": "F",
+    "status": "returned",
+    "remarks": "Application returned on 01.08.2025",
+    "applicant_type": "New PA-CB",
+    "number": 1
+  },
+  {
+    "slug": "6point3-technologies-private-limited",
+    "name": "6Point3 Technologies Private Limited",
+    "table": "F",
+    "status": "returned",
+    "remarks": "Application returned on 16.07.2024",
+    "applicant_type": "Existing PA-CB",
+    "number": 2
+  },
+  {
+    "slug": "alt-pay-technologies-private-limited",
+    "name": "Alt Pay Technologies Private Limited",
+    "table": "F",
+    "status": "returned",
+    "remarks": "Application returned on 16.10.2026",
+    "applicant_type": "New PA-CB",
+    "number": 3
+  },
+  {
+    "slug": "arm-commercial-services-private-limited",
+    "name": "ARM Commercial Services Private Limited",
+    "table": "F",
+    "status": "returned",
+    "remarks": "Application returned on 01.10.2026",
+    "applicant_type": "New PA-CB",
+    "number": 4
+  },
+  {
+    "slug": "appreciate-credit-technologies-india-private-limited",
+    "name": "Appreciate Credit Technologies India Private Limited",
+    "table": "F",
+    "status": "returned",
+    "remarks": "Application returned on 27.08.2024",
+    "applicant_type": "New PA-CB",
+    "number": 5
+  },
+  {
+    "slug": "decfin-tech-private-limited",
+    "name": "Decfin Tech Private Limited",
+    "table": "F",
+    "status": "returned",
+    "remarks": "Application returned on 28.04.2025",
+    "applicant_type": "New PA-CB",
+    "number": 6
+  },
+  {
+    "slug": "insonline-india-private-limited",
+    "name": "InsOnline India Private Limited",
+    "table": "F",
+    "status": "refused",
+    "remarks": "Application refused on 20.03.2025",
+    "applicant_type": "Existing PA-CB",
+    "number": 7
+  },
+  {
+    "slug": "in-solutions-global-limited",
+    "name": "In-Solutions Global Limited",
+    "table": "F",
+    "status": "returned",
+    "remarks": "Application returned on 23.05.2025",
+    "applicant_type": "New PA-CB",
+    "number": 8
+  },
+  {
+    "slug": "kgc-infotech-private-limited",
+    "name": "KGC Infotech Private Limited",
+    "table": "F",
+    "status": "returned",
+    "remarks": "Application returned on 13.08.2025",
+    "applicant_type": "New PA-CB",
+    "number": 9
+  },
+  {
+    "slug": "letzpay-solution-private-limited",
+    "name": "Letzpay Solution Private Limited",
+    "table": "F",
+    "status": "returned",
+    "remarks": "Application returned on 20.08.2025",
+    "applicant_type": "New PA-CB",
+    "number": 10
+  },
+  {
+    "slug": "nexg-payments-private-limited",
+    "name": "NexG Payments Private Limited",
+    "table": "F",
+    "status": "returned",
+    "remarks": "Application returned on 01.08.2025",
+    "applicant_type": "New PA-CB",
+    "number": 11
+  },
+  {
+    "slug": "ntt-data-payment-services-india-limited",
+    "name": "NTT DATA payment services India Limited",
+    "table": "F",
+    "status": "returned",
+    "remarks": "Application returned on 28.04.2025",
+    "applicant_type": "New PA-CB",
+    "number": 12
+  },
+  {
+    "slug": "paygrex-technologies-private-limited",
+    "name": "Paygrex Technologies Private Limited Ω",
+    "table": "F",
+    "status": "returned",
+    "remarks": "Application returned on 08.12.2025",
+    "applicant_type": "New PA-CB",
+    "number": 13
+  },
+  {
+    "slug": "pozium-ventures-private-limited",
+    "name": "Pozium Ventures Private Limited",
+    "table": "F",
+    "status": "returned",
+    "remarks": "Application returned on 29.07.2024",
+    "applicant_type": "Existing PA-CB",
+    "number": 14
+  },
+  {
+    "slug": "quick-forex-limited",
+    "name": "Quick Forex Limited",
+    "table": "F",
+    "status": "returned",
+    "remarks": "Application returned on 07.11.2024 and 04.09.2026",
+    "applicant_type": "New PA-CB",
+    "number": 15
+  },
+  {
+    "slug": "srs-live-technologies-private-limited",
+    "name": "SRS Live Technologies Private Limited",
+    "table": "F",
+    "status": "returned",
+    "remarks": "Application returned on 28.04.2025",
+    "applicant_type": "New PA-CB",
+    "number": 16
+  },
+  {
+    "slug": "stripe-india-private-limited",
+    "name": "Stripe India Private Limited Ω",
+    "table": "F",
+    "status": "returned",
+    "remarks": "Application returned on 12.07.2024",
+    "applicant_type": "New PA-CB",
+    "number": 17
+  },
+  {
+    "slug": "one-mobikwik-systems-limited",
+    "name": "One MobiKwik Systems Limited",
+    "table": "G",
+    "status": "in_principle",
+    "remarks": "In-Principle Authorisation Granted",
+    "applicant_type": null,
+    "number": 1
+  },
+  {
+    "slug": "payswiff-technologies-private-limited",
+    "name": "Payswiff Technologies Private Limited",
+    "table": "G",
+    "status": "in_principle",
+    "remarks": "In-Principle Authorisation Granted",
+    "applicant_type": null,
+    "number": 2
+  },
+  {
+    "slug": "rnfi-services-limited",
+    "name": "RNFI Services Limited",
+    "table": "G",
+    "status": "in_principle",
+    "remarks": "In-Principle Authorisation Granted",
+    "applicant_type": null,
+    "number": 3
+  },
+  {
+    "slug": "skilworth-technologies-private-limited",
+    "name": "Skilworth Technologies Private Limited",
+    "table": "G",
+    "status": "in_principle",
+    "remarks": "In-Principle Authorisation Granted",
+    "applicant_type": null,
+    "number": 4
+  },
+  {
+    "slug": "spice-money-limited",
+    "name": "Spice Money Limited",
+    "table": "G",
+    "status": "in_principle",
+    "remarks": "In-Principle Authorisation Granted",
+    "applicant_type": null,
+    "number": 5
+  },
+  {
+    "slug": "alliance-network-india-private-limited",
+    "name": "Alliance Network India Private Limited",
+    "table": "G",
+    "status": "under_process",
+    "remarks": "Application under process",
+    "applicant_type": null,
+    "number": 6
+  },
+  {
+    "slug": "digitsecure-india-private-limited",
+    "name": "Digitsecure India Private limited",
+    "table": "G",
+    "status": "under_process",
+    "remarks": "Application under process",
+    "applicant_type": null,
+    "number": 7
+  },
+  {
+    "slug": "nearby-technologies-private-limited",
+    "name": "Nearby Technologies Private Limited",
+    "table": "G",
+    "status": "under_process",
+    "remarks": "Application under process",
+    "applicant_type": null,
+    "number": 8
+  },
+  {
+    "slug": "resilient-innovations-private-limited",
+    "name": "Resilient Innovations Private Limited",
+    "table": "G",
+    "status": "under_process",
+    "remarks": "Application under process",
+    "applicant_type": null,
+    "number": 9
+  },
+  {
+    "slug": "innopay-technologies-private-limited",
+    "name": "Innopay Technologies Private Limited Ω",
+    "table": "I",
+    "status": "returned",
+    "remarks": "Application returned on 08.05.2026",
+    "applicant_type": "Existing PA-P",
+    "number": 1
+  },
+  {
+    "slug": "iserveu-payment-services-private-limited",
+    "name": "IServeU Payment Services Private Limited",
+    "table": "I",
+    "status": "returned",
+    "remarks": "Application returned on 15.05.2026",
+    "applicant_type": "Existing PA-P",
+    "number": 2
+  },
+  {
+    "slug": "ippopay-technologies-private-limited",
+    "name": "Ippopay Technologies Private Limited",
+    "table": "I",
+    "status": "returned",
+    "remarks": "Application returned on 17.03.2026",
+    "applicant_type": "New PA-P",
+    "number": 3
+  },
+  {
+    "slug": "kamaal-universe-private-limited",
+    "name": "Kamaal Universe Private Limited",
+    "table": "I",
+    "status": "returned",
+    "remarks": "Application returned on 02.09.2026",
+    "applicant_type": "New PA-P",
+    "number": 4
+  },
+  {
+    "slug": "radiant-cash-management-services",
+    "name": "Radiant Cash Management Services",
+    "table": "I",
+    "status": "returned",
+    "remarks": "Application returned on 02.04.2026",
+    "applicant_type": "New PA-P",
+    "number": 5
+  },
+  {
+    "slug": "paypoint-india-network-private-limited",
+    "name": "PayPoint India Network Private Limited",
+    "table": "I",
+    "status": "returned",
+    "remarks": "Application returned on 20.04.2026",
+    "applicant_type": "New PA-P",
+    "number": 6
+  }
+]

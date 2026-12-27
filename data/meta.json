@@ -1,0 +1,82 @@
+{
+  "attribution": "Reserve Bank of India, list of authorised payment systems (21/12/2026) and status of aggregator applications (16/12/2026)",
+  "source_name": "Reserve Bank of India: Certificates of Authorisation under the Payment and Settlement Systems Act, 2007, and Status of Applications from Payment Aggregators",
+  "source_url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=12043",
+  "license": "RBI material, reproduced accurately with acknowledgement under the RBI website disclaimer",
+  "latest_fetched_at": "2026-12-26",
+  "caveats": [
+    "This is a dated copy. RBI may have changed either list since then.",
+    "Not being listed here does not prove a company is unauthorised, and being listed does not prove it is safe.",
+    "An application, including one with in-principle approval, is not a final authorisation.",
+    "Banks need no aggregator authorisation. UPI apps are on a separate NPCI list.",
+    "Prepaid and \"other\" applications are not included.",
+    "The fields slug, status and type are ours. Names, systems, dates and remarks are as RBI wrote them.",
+    "An application marked Ω was withdrawn by the entity. Its status is still \"returned\", because that is what RBI writes in the remarks.",
+    "RBI often prints one date for several systems of a company. That date is repeated on each system here, and a system added later may have been authorised after it.",
+    "One operator, Ola Financial Services Pvt. Ltd., has a printed validity date (31.10.2026) earlier than the list itself. RBI still lists it as authorised."
+  ],
+  "counts": {
+    "operators": 224,
+    "applications": 154,
+    "operators_by_status": {
+      "authorised": 165,
+      "revoked": 6,
+      "ceased": 11,
+      "surrendered": 31,
+      "cancelled": 7,
+      "cancellation_in_process": 4
+    },
+    "applications_by_status": {
+      "in_principle": 18,
+      "under_process": 11,
+      "returned": 117,
+      "refused": 8
+    }
+  },
+  "application_tables": {
+    "A": "Table A: Existing PAs-O which can operate as Payment Aggregators- Online",
+    "B": "Table B: New PAs-Online– Applications which have been granted in-principle authorisation / applications which are currently under process – Cannot operate",
+    "C": "Table C: PA-Online – Applications which were returned / withdrawn / refused- Cannot operate",
+    "D": "Table D: Existing PAs-CB which can operate as Payment Aggregator- Cross Border",
+    "E": "Table E: New PAs-CB – Applications which are currently under process – Cannot operate-",
+    "F": "Table F: PAs-CB - Applications which were returned / withdrawn / refused- Cannot operate",
+    "G": "Table G: Existing PAs-P which can operate as Payment Aggregator- Physical",
+    "I": "Table I: PAs-P- Applications which were returned / withdrawn / refused- Cannot operate"
+  },
+  "name_marks": {
+    "Ω": "Application was withdrawn by this entity.",
+    "*": "All approvals related to international activities given to NPCI have been transferred to NPCI International Payments Limited (NIPL), a wholly owned subsidiary of NPCI, with effect from August 10, 2020"
+  },
+  "sources": [
+    {
+      "file": "authorised.html",
+      "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=12043",
+      "date": "2026-12-26",
+      "as_on": "2026-12-21",
+      "sha256": "2d1f0ff6a43ea6b68e3a18417980b0c4ed0293f88bb798332b152e527db43278"
+    },
+    {
+      "file": "applications.html",
+      "url": "https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=4236",
+      "date": "2026-12-26",
+      "as_on": "2026-12-16",
+      "sha256": "e047d0eb629f7cd428ef99efde5f522db69bc6c9a1189f6ac8dc82cac77dec31"
+    },
+    {
+      "file": "operators.json",
+      "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=12043",
+      "date": "2026-12-26",
+      "as_on": "2026-12-21",
+      "sha256": "cca3bf64990df7d0b8b05df4b4a9dc0d10456c30570f0c7a975c19d2fc8ded27",
+      "note": "rows read from authorised.html"
+    },
+    {
+      "file": "applications.json",
+      "url": "https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=4236",
+      "date": "2026-12-26",
+      "as_on": "2026-12-16",
+      "sha256": "a61554834bd5005b43b7bc0824c6f0bf07ba26a60174a4dcb8d43973df4a2b41",
+      "note": "rows read from applications.html, section I only"
+    }
+  ]
+}

@@ -1,0 +1,4490 @@
+[
+  {
+    "slug": "the-clearing-corporation-of-india-ltd",
+    "name": "The Clearing Corporation of India Ltd.",
+    "status": "authorised",
+    "type": "fmi",
+    "category": "Financial Market Infrastructure",
+    "number": 1,
+    "systems": [
+      {
+        "system": "Securities segment covering Govt Securities",
+        "authorisationDate": "11.02.2009",
+        "validity": null
+      },
+      {
+        "system": "Forex Settlement Segment comprising of sub-segments a. USD-INR segment or such other currency pairs as may be approved by the Reserve Bank from time to time; b. CLS segment – Continuous Linked Settlement (Settlement of Cross Currency Deals), c. Forex Forward segment",
+        "authorisationDate": "11.02.2009",
+        "validity": null
+      },
+      {
+        "system": "Derivatives segment comprising of sub-segments- a. Rupee denominated trades in IRS & FRA;",
+        "authorisationDate": "11.02.2009",
+        "validity": null
+      },
+      {
+        "system": "b. FX Options Segment;",
+        "authorisationDate": "05.06.2025",
+        "validity": null
+      },
+      {
+        "system": "Act as a Tri-Party Repo Agent and to offer Tri-Party Repo in Government Securities",
+        "authorisationDate": "07.08.2018",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "amc-repo-clearing-limited",
+    "name": "AMC Repo Clearing Limited",
+    "status": "authorised",
+    "type": "ccp",
+    "category": "Central Counter Parties",
+    "number": 1,
+    "systems": [
+      {
+        "system": "Repo transactions in corporate debt securities",
+        "authorisationDate": "28.02.2023",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "national-payments-corporation-of-india-npci",
+    "name": "National Payments Corporation of India (NPCI)*",
+    "status": "authorised",
+    "type": "retail",
+    "category": "Retail Payments Organisation",
+    "number": 1,
+    "systems": [
+      {
+        "system": "National Financial Switch (NFS)",
+        "authorisationDate": "15.10.2009",
+        "validity": null
+      },
+      {
+        "system": "Immediate Payment Service (IMPS)",
+        "authorisationDate": "12.10.2010",
+        "validity": null
+      },
+      {
+        "system": "Affiliation of RuPay Cards (debit cards/ prepaid cards) issued by banks and co-branded credit cards issued by non-banking financial companies (NBFCs) or any other entity approved by the RBI.",
+        "authorisationDate": "12.07.2012",
+        "validity": null
+      },
+      {
+        "system": "National Automatic Clearing House (NACH)",
+        "authorisationDate": "23.05.2013",
+        "validity": null
+      },
+      {
+        "system": "Aadhar Enabled Payments System (AEPS)",
+        "authorisationDate": "11.01.2011",
+        "validity": null
+      },
+      {
+        "system": "Operation of Cheque Truncation System",
+        "authorisationDate": "21.09.2011",
+        "validity": null
+      },
+      {
+        "system": "Unified Payments Interface",
+        "authorisationDate": "24.08.2016",
+        "validity": null
+      },
+      {
+        "system": "National Electronic Toll Collection (NETC)",
+        "authorisationDate": "11.02.2019",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "npci-bharat-billpay-limited",
+    "name": "NPCI Bharat BillPay Limited",
+    "status": "authorised",
+    "type": "mobile-net-banking",
+    "category": "Interoperable Mobile and Net Banking",
+    "number": 1,
+    "systems": [
+      {
+        "system": "Interoperable Mobile and Net Banking solution- ‘Banking Connect’",
+        "authorisationDate": "09.12.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "npci-bharat-billpay-limited",
+    "name": "NPCI Bharat BillPay Limited",
+    "status": "authorised",
+    "type": "bbpcu",
+    "category": "Bharat Bill Payment Central Unit (BBPCU)",
+    "number": 1,
+    "systems": [
+      {
+        "system": "Bharat Bill Payment Central Unit (BBPCU)",
+        "authorisationDate": "26.07.2017",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "avenuesai-limited-formerly-infibeam-avenues-limited-and-avenues-india-private-limited",
+    "name": "AvenuesAI Limited (formerly Infibeam Avenues Limited and Avenues India Private Limited)",
+    "status": "authorised",
+    "type": "bbpou",
+    "category": "Bharat Bill Payment Operating Units (BBPOUs)",
+    "number": 1,
+    "systems": [
+      {
+        "system": "Bharat Bill Payment Operating Unit (BBPOU) under Bharat Bill Payment System (BBPS)",
+        "authorisationDate": "17.10.2017",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "csc-e-governance-services-india-ltd",
+    "name": "CSC e – Governance Services India Ltd",
+    "status": "authorised",
+    "type": "bbpou",
+    "category": "Bharat Bill Payment Operating Units (BBPOUs)",
+    "number": 2,
+    "systems": [
+      {
+        "system": "Bharat Bill Payment Operating Unit (BBPOU) under Bharat Bill Payment System (BBPS)",
+        "authorisationDate": "21.09.2017",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "euronet-services-india-private-limited",
+    "name": "Euronet Services India Private Limited",
+    "status": "authorised",
+    "type": "bbpou",
+    "category": "Bharat Bill Payment Operating Units (BBPOUs)",
+    "number": 3,
+    "systems": [
+      {
+        "system": "Bharat Bill Payment Operating Unit (BBPOU) under Bharat Bill Payment System (BBPS)",
+        "authorisationDate": "05.09.2017",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "indiaideas-com-limited",
+    "name": "IndiaIdeas.com Limited",
+    "status": "authorised",
+    "type": "bbpou",
+    "category": "Bharat Bill Payment Operating Units (BBPOUs)",
+    "number": 4,
+    "systems": [
+      {
+        "system": "Bharat Bill Payment Operating Unit (BBPOU) under Bharat Bill Payment System (BBPS)",
+        "authorisationDate": "02.08.2017",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "ebix-payment-services-private-limited-formerly-itz-cash-card-limited",
+    "name": "Ebix Payment Services Private Limited (formerly Itz Cash Card Limited)",
+    "status": "authorised",
+    "type": "bbpou",
+    "category": "Bharat Bill Payment Operating Units (BBPOUs)",
+    "number": 5,
+    "systems": [
+      {
+        "system": "Bharat Bill Payment Operating Unit (BBPOU) under Bharat Bill Payment System (BBPS)",
+        "authorisationDate": "28.08.2017",
+        "validity": "Valid up to 30.09.2027"
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "spice-money-limited",
+    "name": "Spice Money Limited",
+    "status": "authorised",
+    "type": "bbpou",
+    "category": "Bharat Bill Payment Operating Units (BBPOUs)",
+    "number": 6,
+    "systems": [
+      {
+        "system": "Bharat Bill Payment Operating Unit (BBPOU) under Bharat Bill Payment System (BBPS)",
+        "authorisationDate": "22.08.2017",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "worldline-epayments-india-private-limited-formerly-ingenico-epayments-india-private-limited-and-techprocess-payment-services-limited",
+    "name": "Worldline ePayments India Private Limited (formerly Ingenico ePayments India Private Limited and TechProcess Payment Services Limited)",
+    "status": "authorised",
+    "type": "bbpou",
+    "category": "Bharat Bill Payment Operating Units (BBPOUs)",
+    "number": 7,
+    "systems": [
+      {
+        "system": "Bharat Bill Payment Operating Unit (BBPOU) under Bharat Bill Payment System (BBPS)",
+        "authorisationDate": "16.08.2017",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "one-mobikwik-systems-limited",
+    "name": "One Mobikwik Systems Limited",
+    "status": "authorised",
+    "type": "bbpou",
+    "category": "Bharat Bill Payment Operating Units (BBPOUs)",
+    "number": 8,
+    "systems": [
+      {
+        "system": "Bharat Bill Payment Operating Unit (BBPOU) under Bharat Bill Payment System (BBPS)",
+        "authorisationDate": "24.01.2019",
+        "validity": "Valid up to 31.03.2027"
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "payu-payments-private-limited",
+    "name": "PayU Payments Private Limited",
+    "status": "authorised",
+    "type": "bbpou",
+    "category": "Bharat Bill Payment Operating Units (BBPOUs)",
+    "number": 9,
+    "systems": [
+      {
+        "system": "Bharat Bill Payment Operating Unit (BBPOU) under Bharat Bill Payment System (BBPS)",
+        "authorisationDate": "17.06.2022",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "phonepe-limited-formerly-phonepe-private-limited",
+    "name": "PhonePe Limited (formerly PhonePe Private Limited)",
+    "status": "authorised",
+    "type": "bbpou",
+    "category": "Bharat Bill Payment Operating Units (BBPOUs)",
+    "number": 10,
+    "systems": [
+      {
+        "system": "Bharat Bill Payment Operating Unit (BBPOU) under Bharat Bill Payment System (BBPS)",
+        "authorisationDate": "03.03.2022",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "american-express-banking-corp-usa",
+    "name": "American Express Banking Corp., USA",
+    "status": "authorised",
+    "type": "cards",
+    "category": "Cards Payment Networks",
+    "number": 1,
+    "systems": [
+      {
+        "system": "Affiliation of credit cards/debit cards/prepaid cards issued by banks and co-branded credit cards issued by non-banking financial companies (NBFCs) or any other entity approved by the Reserve Bank of India.",
+        "authorisationDate": "31.03.2009",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "diners-club-international-ltd-usa",
+    "name": "Diners Club International Ltd., USA",
+    "status": "authorised",
+    "type": "cards",
+    "category": "Cards Payment Networks",
+    "number": 2,
+    "systems": [
+      {
+        "system": "Affiliation of credit card issued by banks or any other entity approved by the Reserve Bank of India.",
+        "authorisationDate": "30.06.2010",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "mastercard-asia-pacific-pte-ltd-singapore-earlier-mastercard-international-incorporated-usa-was-performing-this-activity",
+    "name": "MasterCard Asia/ Pacific Pte. Ltd., Singapore (Earlier MasterCard International Incorporated, USA was performing this activity)",
+    "status": "authorised",
+    "type": "cards",
+    "category": "Cards Payment Networks",
+    "number": 3,
+    "systems": [
+      {
+        "system": "Affiliation of credit cards/ debit cards/ prepaid cards issued by banks and co-branded credit cards issued by non-banking financial companies (NBFCs) or any other entity approved by the Reserve Bank of India.",
+        "authorisationDate": "01.12.2014",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "national-payments-corporation-of-india",
+    "name": "National Payments Corporation of India",
+    "status": "authorised",
+    "type": "cards",
+    "category": "Cards Payment Networks",
+    "number": 4,
+    "systems": [
+      {
+        "system": "Affiliation of RuPay Cards (debit cards/ prepaid cards) issued by banks and co-branded credit cards issued by non-banking financial companies (NBFCs) or any other entity approved by the RBI.",
+        "authorisationDate": "12.07.2012",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "visa-worldwide-pte-limited-singapore-earlier-visa-international-service-association-usa-was-performing-this-activity",
+    "name": "Visa Worldwide Pte. Limited, Singapore (Earlier Visa International Service Association, USA was performing this activity)",
+    "status": "authorised",
+    "type": "cards",
+    "category": "Cards Payment Networks",
+    "number": 5,
+    "systems": [
+      {
+        "system": "Affiliation of credit cards/ debit cards/ prepaid cards issued by banks and co-branded credit cards issued by non-banking financial companies (NBFCs) or any other entity approved by the RBI.",
+        "authorisationDate": "01.04.2010",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "bahrain-financing-company-bsc-c",
+    "name": "Bahrain Financing Company, BSC (C)",
+    "status": "authorised",
+    "type": "cross-border",
+    "category": "Cross border Money Transfer – in-bound only",
+    "number": 1,
+    "systems": [
+      {
+        "system": "Money Transfer Service (MTSS)– cross border in-bound service (customer to customer) known as “EzRemit”",
+        "authorisationDate": "30.09.2009",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "dandelion-payments-inc-formerly-continental-exchange-solutions-inc-usa",
+    "name": "Dandelion Payments Inc. (formerly Continental Exchange Solutions Inc, USA)",
+    "status": "authorised",
+    "type": "cross-border",
+    "category": "Cross border Money Transfer – in-bound only",
+    "number": 2,
+    "systems": [
+      {
+        "system": "MTSS- cross border in-bound service (customer to customer) known as “Ria Money Transfer”",
+        "authorisationDate": "28.04.2014",
+        "validity": "Valid upto 31.03.2027"
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "moneygram-payment-systems-inc-usa",
+    "name": "MoneyGram Payment Systems Inc, USA.",
+    "status": "authorised",
+    "type": "cross-border",
+    "category": "Cross border Money Transfer – in-bound only",
+    "number": 3,
+    "systems": [
+      {
+        "system": "MTSS- cross border in-bound service (customer to customer) known as “MoneyGram or MoneyGram International”",
+        "authorisationDate": "25.05.2009",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "muthoot-finserve-usa-inc-formerly-royal-exchange-usa-inc",
+    "name": "Muthoot Finserve USA Inc. {formerly Royal Exchange (USA) Inc.}",
+    "status": "authorised",
+    "type": "cross-border",
+    "category": "Cross border Money Transfer – in-bound only",
+    "number": 4,
+    "systems": [
+      {
+        "system": "MTSS- cross border in-bound service (customer to customer)",
+        "authorisationDate": "30.09.2009",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "wall-street-exchange-centre-llc-uae",
+    "name": "Wall Street Exchange Centre LLC, UAE",
+    "status": "authorised",
+    "type": "cross-border",
+    "category": "Cross border Money Transfer – in-bound only",
+    "number": 5,
+    "systems": [
+      {
+        "system": "MTSS- cross border in-bound service (customer to customer) known as “Instant Cash”",
+        "authorisationDate": "30.09.2009",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "western-union-financial-services-incorporated-usa",
+    "name": "Western Union Financial Services Incorporated, USA",
+    "status": "authorised",
+    "type": "cross-border",
+    "category": "Cross border Money Transfer – in-bound only",
+    "number": 6,
+    "systems": [
+      {
+        "system": "MTSS- cross border in-bound service (customer to customer) known as “Western Union or WU”",
+        "authorisationDate": "31.03.2009",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "bank-of-india",
+    "name": "Bank of India",
+    "status": "authorised",
+    "type": "atm",
+    "category": "ATM Networks",
+    "number": 1,
+    "systems": [
+      {
+        "system": "‘BANCS’ – ATM network",
+        "authorisationDate": "12.08.2009",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "euronet-services-india-private-limited",
+    "name": "Euronet Services India Private Limited",
+    "status": "authorised",
+    "type": "atm",
+    "category": "ATM Networks",
+    "number": 2,
+    "systems": [
+      {
+        "system": "CASHNET – ATM Network",
+        "authorisationDate": "25.05.2009",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "national-payments-corporation-of-india",
+    "name": "National Payments Corporation of India",
+    "status": "authorised",
+    "type": "atm",
+    "category": "ATM Networks",
+    "number": 3,
+    "systems": [
+      {
+        "system": "National Financial Switch (NFS)",
+        "authorisationDate": "15.10.2009",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "punjab-national-bank",
+    "name": "Punjab National Bank",
+    "status": "authorised",
+    "type": "atm",
+    "category": "ATM Networks",
+    "number": 4,
+    "systems": [
+      {
+        "system": "Bilateral ATM sharing arrangement with Everest Bank of Nepal",
+        "authorisationDate": "05.04.2010",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "state-bank-of-india",
+    "name": "State Bank of India",
+    "status": "authorised",
+    "type": "atm",
+    "category": "ATM Networks",
+    "number": 5,
+    "systems": [
+      {
+        "system": "State Bank Group ATM network",
+        "authorisationDate": "12.08.2009",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "adani-digital-services-private-limited",
+    "name": "Adani Digital Services Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 1,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "23.08.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "aditya-birla-capital-digital-limited",
+    "name": "Aditya Birla Capital Digital Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 2,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as “ABCD”",
+        "authorisationDate": "25.02.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "amazon-pay-india-private-limited-formerly-amazon-online-distribution-services-private-limited",
+    "name": "Amazon Pay (India) Private Limited (formerly Amazon Online Distribution Services Private Limited)",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 3,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as “Amazon Pay balance: Money”",
+        "authorisationDate": "22.03.2017",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "amica-payment-services-private-limited",
+    "name": "Amica Payment Services Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 4,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as “Jupiter Account”",
+        "authorisationDate": "11.06.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "appnit-technologies-private-limited",
+    "name": "Appnit Technologies Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 5,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "22.03.2017",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "avenuesai-limited",
+    "name": "AvenuesAI Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 6,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as “GoWallet”",
+        "authorisationDate": "24.07.2026",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "bajaj-finance-limited",
+    "name": "Bajaj Finance Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 7,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "04.05.2021",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "cashfree-payments-india-private-limited",
+    "name": "Cashfree Payments India Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 8,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Cashfree Payments’",
+        "authorisationDate": "25.10.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "csc-e-governance-services-india-limited",
+    "name": "CSC e-Governance Services India Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 9,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘CSCPay’",
+        "authorisationDate": "23.06.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "delhi-metro-rail-corporation-limited",
+    "name": "Delhi Metro Rail Corporation Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 10,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments for Mass Transit Systems",
+        "authorisationDate": "20.02.2017",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "dreampurse-technologies-private-limited-formerly-hip-bar-private-limited",
+    "name": "Dreampurse Technologies Private Limited (Formerly Hip Bar Private Limited)",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 11,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "09.08.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "ebix-payment-services-private-limited-formerly-itz-cash-card-private-limited",
+    "name": "Ebix Payment Services Private Limited (formerly Itz Cash Card Private Limited)",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 12,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘EBIXCASH’",
+        "authorisationDate": "25.08.2009",
+        "validity": "Valid upto 30.11.2027"
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "i-money-pay-private-limited-formerly-e-meditek-global-private-limited",
+    "name": "I Money Pay Private Limited (formerly E-Meditek Global Private Limited)",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 13,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "07.10.2016",
+        "validity": "Valid upto 31.12.2027"
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "eroute-technologies-private-limited",
+    "name": "Eroute Technologies Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 14,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "10.05.2021",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "euronet-services-india-private-limited",
+    "name": "Euronet Services India Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 15,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "03.08.2021",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "futuretek-commerce-private-limited",
+    "name": "Futuretek Commerce Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 16,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Arthyam’",
+        "authorisationDate": "03.06.2026",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "hindon-mercantile-limited",
+    "name": "Hindon Mercantile Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 17,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "18.10.2023",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "idisha-info-labs-private-limited",
+    "name": "iDisha Info Labs Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 18,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Quick Ride Wallet’",
+        "authorisationDate": "14.06.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "india-transact-services-limited",
+    "name": "India Transact Services Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 19,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Ongo’",
+        "authorisationDate": "30.05.2014",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "in-solutions-global-limited",
+    "name": "In-Solutions Global Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 20,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Consumer Choice Payments’",
+        "authorisationDate": "10.10.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "junio-payments-private-limited",
+    "name": "Junio Payments Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 21,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments knows as ‘Junio’",
+        "authorisationDate": "27.05.2026",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "livquik-technology-india-private-limited",
+    "name": "LivQuik Technology (India) Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 22,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as QuikWallet/ LivQuik",
+        "authorisationDate": "08.08.2016",
+        "validity": "Valid upto 30.09.2027"
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "manappuram-finance-limited",
+    "name": "Manappuram Finance Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 23,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "08.02.2017",
+        "validity": "Valid upto 31.03.2027"
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "mobilepe-fintech-private-limited",
+    "name": "MobilePe Fintech Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 24,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "08.06.2023",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "mpurse-services-pvt-ltd",
+    "name": "Mpurse Services Pvt. Ltd.",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 25,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘mpurse wallet’",
+        "authorisationDate": "30.06.2014",
+        "validity": "Valid upto 30.06.2027"
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "mswipe-technologies-private-limited",
+    "name": "Mswipe Technologies Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 26,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Mswipe’",
+        "authorisationDate": "05.12.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "navi-payment-technologies-private-limited-formerly-uniorbit-payment-solutions-private-limited-and-weizmann-impex-service-enterprise-limited",
+    "name": "Navi Payment Technologies Private Limited (formerly Uniorbit Payment Solutions Private Limited and Weizmann Impex Service Enterprise Limited)",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 27,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "11.12.2015",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "nehat-tech-solutions-private-limited",
+    "name": "Nehat Tech Solutions Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 28,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘EnKash’",
+        "authorisationDate": "17.12.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "obopay-mobile-technology-india-private-limited",
+    "name": "Obopay Mobile Technology India Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 29,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as “Obopay”",
+        "authorisationDate": "17.10.2017",
+        "validity": "Valid up to 31.12.2027"
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "ola-financial-services-pvt-ltd-formerly-zipcash-card-services-private-limited",
+    "name": "Ola Financial Services Pvt. Ltd. (formerly ZipCash Card Services Private Limited)",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 30,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Ola Money’",
+        "authorisationDate": "29.10.2009",
+        "validity": "Valid upto 31.10.2026"
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "one-mobikwik-systems-limited",
+    "name": "One Mobikwik Systems Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 31,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Mobikwik Wallet’",
+        "authorisationDate": "18.07.2013",
+        "validity": "Valid upto 30.09.2027"
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "paul-merchants-finance-private-limited-formerly-paul-fincap-pvt-ltd",
+    "name": "Paul Merchants Finance Private Limited (formerly Paul Fincap Pvt. Ltd.)",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 32,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Paul Pay’",
+        "authorisationDate": "04.06.2015",
+        "validity": "Valid upto 30.06.2027"
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "pay10-services-private-limited",
+    "name": "Pay10 Services Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 33,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Pay10’",
+        "authorisationDate": "30.09.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "payu-payments-private-limited",
+    "name": "PayU Payments Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 34,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "25.07.2016",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "pay-point-india-network-private-limited",
+    "name": "Pay Point India Network Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 35,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Digi Khata’",
+        "authorisationDate": "03.04.2012",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "phonepe-limited-formerly-phonepe-private-limited",
+    "name": "PhonePe Limited (formerly PhonePe Private Limited)",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 36,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘PhonePe’",
+        "authorisationDate": "25.08.2014",
+        "validity": "Valid upto 31.08.2027"
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "pine-labs-limited-formerly-known-as-pine-labs-private-limited",
+    "name": "Pine Labs Limited (formerly known as Pine Labs Private Limited)",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 37,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "10.03.2017",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "pluxee-india-private-limited-formerly-sodexo-svc-india-pvt-ltd",
+    "name": "Pluxee India Private Limited (formerly Sodexo SVC India Pvt. Ltd.,)",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 38,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as 'Pluxee'",
+        "authorisationDate": "25.08.2009",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "pockket-payment-technologies-private-limited",
+    "name": "Pockket Payment Technologies Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 39,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘The Card Company’",
+        "authorisationDate": "28.03.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "premium-ebusiness-ventures-private-limited",
+    "name": "Premium eBusiness Ventures Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 40,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "18.12.2014",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "razorpay-technologies-private-limited",
+    "name": "Razorpay Technologies Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 41,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "25.10.2021",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "revolut-payments-india-private-limited",
+    "name": "Revolut Payments India Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 42,
+    "systems": [
+      {
+        "system": "Prepaid Payments Instruments known as ‘Revolut’",
+        "authorisationDate": "04.04.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "smart-payment-solutions-pvt-ltd",
+    "name": "Smart Payment Solutions Pvt. Ltd.",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 43,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Payworld Money’",
+        "authorisationDate": "30.06.2010",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "spice-money-limited",
+    "name": "Spice Money Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 44,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "09.04.2015",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "transaction-analysts-india-private-ltd",
+    "name": "Transaction Analysts (India) Private Ltd.",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 45,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Transaction Assured’",
+        "authorisationDate": "07.03.2014",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "transcorp-international-limited",
+    "name": "Transcorp International Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 46,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "26.08.2016",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "transerv-limited",
+    "name": "Transerv Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 47,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘dhani pay’",
+        "authorisationDate": "22.02.2016",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "tri-o-tech-solutions-private-ltd",
+    "name": "Tri O Tech Solutions Private Ltd.",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 48,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "18.01.2017",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "true-balance-india-private-limited-formerly-balancehero-india-private-limited",
+    "name": "True Balance India Private Limited (formerly Balancehero India Private Limited)",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 49,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": "18.07.2017",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "tzf-logistic-solutions-private-limited",
+    "name": "TZF Logistic Solutions Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 50,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘BlackBuck’",
+        "authorisationDate": "02.07.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "wizzmoni-financial-services-limited-formerly-unimoni-financial-services-limited-and-uae-exchange-financial-services-ltd",
+    "name": "Wizzmoni Financial Services Limited (formerly Unimoni Financial Services Limited and UAE Exchange & Financial Services Ltd.)",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 51,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments m-wallet known as ‘Wizzmoni’",
+        "authorisationDate": "29.10.2009",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "zikzuk-technologies-private-limited",
+    "name": "ZikZuk Technologies Private Limited",
+    "status": "authorised",
+    "type": "ppi",
+    "category": "Prepaid Payment Instruments",
+    "number": 52,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as “ZikZuk”",
+        "authorisationDate": "14.05.2026",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "1pay-mobileware-private-limited",
+    "name": "1Pay Mobileware Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 1,
+    "systems": [
+      {
+        "system": "PA- O- '1Pay'",
+        "authorisationDate": "14.05.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "14.05.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "adyen-india-technology-services-private-limited",
+    "name": "Adyen India Technology Services Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 2,
+    "systems": [
+      {
+        "system": "PA-O- ‘Adyen’",
+        "authorisationDate": "15.07.2024",
+        "validity": null
+      },
+      {
+        "system": "PA- CB- -O",
+        "authorisationDate": "15.07.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "airpay-payment-services-private-limited",
+    "name": "Airpay Payment Services Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 3,
+    "systems": [
+      {
+        "system": "PA-O- ‘Airpay’",
+        "authorisationDate": "22.11.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "22.11.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "22.11.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "amazon-pay-india-private-limited",
+    "name": "Amazon Pay (India) Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 4,
+    "systems": [
+      {
+        "system": "PA-O- 'Amazon Pay'",
+        "authorisationDate": "20.02.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "20.02.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-CB-O",
+        "authorisationDate": "20.02.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "aurionpro-payment-solutions-private-limited",
+    "name": "Aurionpro Payment Solutions Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 5,
+    "systems": [
+      {
+        "system": "PA-O- ‘AuroPay’",
+        "authorisationDate": "12.06.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "12.06.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "12.06.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "aurus-paytech-private-limited",
+    "name": "Aurus Paytech Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 6,
+    "systems": [
+      {
+        "system": "PA-O- ‘AurusPaytech’",
+        "authorisationDate": "21.04.2026",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "21.04.2026",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "avenuesai-limited-formerly-infibeam-avenues-limited-and-avenues-india-private-limited",
+    "name": "AvenuesAI Limited (formerly Infibeam Avenues Limited and Avenues India Private Limited)",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 7,
+    "systems": [
+      {
+        "system": "PA-O- ‘AvenuesAI’",
+        "authorisationDate": "04.03.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "04.03.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "bny-finserv-private-limited",
+    "name": "BNY Finserv Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 8,
+    "systems": [
+      {
+        "system": "PA-O- ‘BNYPay’",
+        "authorisationDate": "09.06.2026",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "boku-network-services-in-private-limited",
+    "name": "Boku Network Services IN Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 9,
+    "systems": [
+      {
+        "system": "PA-O- 'Boku'",
+        "authorisationDate": "05.04.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- O",
+        "authorisationDate": "05.04.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "cashfree-payments-india-private-limited",
+    "name": "Cashfree Payments India Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 10,
+    "systems": [
+      {
+        "system": "PA- O- ‘Cashfree’",
+        "authorisationDate": "19.12.2023",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "19.12.2023",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "19.12.2023",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "cams-payment-services-private-limited-formerly-computer-age-management-services-limited",
+    "name": "CAMS Payment Services Private Limited (formerly Computer Age Management Services Limited)",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 11,
+    "systems": [
+      {
+        "system": "PA-O-",
+        "authorisationDate": "10.04.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "10.04.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "concerto-software-and-systems-private-limited",
+    "name": "Concerto Software and Systems Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 12,
+    "systems": [
+      {
+        "system": "PA-O- ‘VegaaH’",
+        "authorisationDate": "12.03.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "12.03.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "12.03.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "decfin-tech-private-limited",
+    "name": "Decfin Tech Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 13,
+    "systems": [
+      {
+        "system": "PA-O- 'Decentro'",
+        "authorisationDate": "06.02.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "06.02.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "digiotech-solutions-private-limited",
+    "name": "Digiotech Solutions Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 14,
+    "systems": [
+      {
+        "system": "PA-O ‘Digio’",
+        "authorisationDate": "01.01.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "dreamplug-paytech-solutions-private-limited",
+    "name": "Dreamplug Paytech Solutions Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 15,
+    "systems": [
+      {
+        "system": "PA- O- 'CRED'",
+        "authorisationDate": "10.03.2026",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "10.03.2026",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "easebuzz-private-limited",
+    "name": "Easebuzz Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 16,
+    "systems": [
+      {
+        "system": "PA-O- ‘Easebuzz’",
+        "authorisationDate": "10.02.2025",
+        "validity": null
+      },
+      {
+        "system": "PA- P",
+        "authorisationDate": "10.02.2025",
+        "validity": null
+      },
+      {
+        "system": "PA- CB- I & O",
+        "authorisationDate": "10.02.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "electronic-payment-and-services-private-limited",
+    "name": "Electronic Payment and Services Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 17,
+    "systems": [
+      {
+        "system": "PA-O-‘BANCS Pay’",
+        "authorisationDate": "18.12.2026",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "finacus-solutions-private-limited",
+    "name": "Finacus Solutions Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 18,
+    "systems": [
+      {
+        "system": "PA-O- 'Finacus'",
+        "authorisationDate": "19.03.2024",
+        "validity": null
+      },
+      {
+        "system": "PA- P",
+        "authorisationDate": "19.03.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "finlogic-technologies-india-private-limited",
+    "name": "Finlogic Technologies India Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 19,
+    "systems": [
+      {
+        "system": "PA-O- ‘ePAYnow’",
+        "authorisationDate": "05.08.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "first-data-india-private-limited",
+    "name": "First Data (India) Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 20,
+    "systems": [
+      {
+        "system": "PA- O- ‘Fiserv’",
+        "authorisationDate": "14.11.2025",
+        "validity": null
+      },
+      {
+        "system": "PA- P",
+        "authorisationDate": "14.11.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "14.11.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "futuretek-commerce-private-limited",
+    "name": "Futuretek Commerce Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 21,
+    "systems": [
+      {
+        "system": "PA-O- ‘Getepay’",
+        "authorisationDate": "20.05.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "20.05.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-CB-I & O",
+        "authorisationDate": "20.05.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "gobrisk-technologies-private-limited",
+    "name": "GoBrisk Technologies Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 22,
+    "systems": [
+      {
+        "system": "PA-CB-I & O- ‘Briskpe’",
+        "authorisationDate": "26.12.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "google-india-digital-services-private-limited",
+    "name": "Google India Digital Services Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 23,
+    "systems": [
+      {
+        "system": "PA-O",
+        "authorisationDate": "19.12.2023",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "19.12.2023",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "gvp-infotech-limited",
+    "name": "GVP Infotech Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 24,
+    "systems": [
+      {
+        "system": "PA-O-'Arthpay'",
+        "authorisationDate": "29.01.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "29.01.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "29.01.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "hiveloop-internet-private-limited",
+    "name": "Hiveloop Internet Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 25,
+    "systems": [
+      {
+        "system": "PA-O- ‘HIPL’",
+        "authorisationDate": "05.05.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "in-solutions-global-limited",
+    "name": "In-Solutions Global Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 26,
+    "systems": [
+      {
+        "system": "PA-O- ‘ISGPAY’",
+        "authorisationDate": "04.12.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "04.12.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "04.12.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "i-money-pay-private-limited",
+    "name": "I Money Pay Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 27,
+    "systems": [
+      {
+        "system": "PA-O- ‘I Money Pay’",
+        "authorisationDate": "10.02.2026",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "indiaideas-com-limited",
+    "name": "IndiaIdeas.com Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 28,
+    "systems": [
+      {
+        "system": "PA-O- ‘Billdesk’",
+        "authorisationDate": "31.05.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "31.05.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "31.05.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "innoviti-technologies-private-limited",
+    "name": "Innoviti Technologies Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 29,
+    "systems": [
+      {
+        "system": "PA-O- ‘Link’",
+        "authorisationDate": "22.03.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "22.03.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "instanow-info-systems-private-limited",
+    "name": "Instanow Info Systems Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 30,
+    "systems": [
+      {
+        "system": "PA-O- ‘InstiFi’",
+        "authorisationDate": "03.06.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "03.06.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "jio-payment-solutions-limited",
+    "name": "Jio Payment Solutions Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 31,
+    "systems": [
+      {
+        "system": "PA-O- ‘Jio’",
+        "authorisationDate": "28.10.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "28.10.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "28.10.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "juspay-technologies-private-limited",
+    "name": "Juspay Technologies Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 32,
+    "systems": [
+      {
+        "system": "PA-O",
+        "authorisationDate": "06.02.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "06.02.2024",
+        "validity": null
+      },
+      {
+        "system": "PA- CB- I & O",
+        "authorisationDate": "06.02.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "khatabook-technologies-private-limited",
+    "name": "Khatabook Technologies Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 33,
+    "systems": [
+      {
+        "system": "PA-O-- ‘Khatabook Pay’",
+        "authorisationDate": "13.06.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "13.06.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "les-amis-private-limited",
+    "name": "Les Amis Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 34,
+    "systems": [
+      {
+        "system": "PA-CB- I & O- ‘EximPe’",
+        "authorisationDate": "06.02.2026",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "lyra-network-private-limited",
+    "name": "Lyra Network Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 35,
+    "systems": [
+      {
+        "system": "PA-O- ‘Lyra’",
+        "authorisationDate": "17.10.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "17.10.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "17.10.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "mmad-communications-private-limited",
+    "name": "MMAD Communications Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 36,
+    "systems": [
+      {
+        "system": "PA-O- ‘Mpay’",
+        "authorisationDate": "24.10.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "24.10.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "24.10.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "mswipe-technologies-private-limited",
+    "name": "Mswipe Technologies Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 37,
+    "systems": [
+      {
+        "system": "PA-O- ‘Mswipe’",
+        "authorisationDate": "16.02.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "16.02.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "nehat-tech-solutions-private-limited",
+    "name": "Nehat Tech Solutions Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 38,
+    "systems": [
+      {
+        "system": "PA-O- ‘EnKash’",
+        "authorisationDate": "19.12.2023",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "19.12.2023",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "nomisma-mobile-solutions-private-limited",
+    "name": "Nomisma Mobile Solutions Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 39,
+    "systems": [
+      {
+        "system": "PA-O- ‘ftcash’",
+        "authorisationDate": "04.03.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "04.03.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-CB (I & O)",
+        "authorisationDate": "04.03.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "ndl-database-management-limited",
+    "name": "NDL Database Management Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 40,
+    "systems": [
+      {
+        "system": "PA-O- 'PayGov India' / 'SurePay'",
+        "authorisationDate": "22.05.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "ntt-data-payment-services-india-private-limited",
+    "name": "NTT Data Payment Services India Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 41,
+    "systems": [
+      {
+        "system": "PA- O- ‘NTT Data’",
+        "authorisationDate": "29.10.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "29.10.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "omniware-technologies-private-limited",
+    "name": "Omniware Technologies Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 42,
+    "systems": [
+      {
+        "system": "PA-O- 'Omniware'",
+        "authorisationDate": "02.12.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "02.12.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "open-financial-technologies-private-limited",
+    "name": "Open Financial Technologies Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 43,
+    "systems": [
+      {
+        "system": "PA-O- ‘Open’",
+        "authorisationDate": "19.12.2023",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "pay10-services-private-limited",
+    "name": "Pay10 Services Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 44,
+    "systems": [
+      {
+        "system": "PA-O- ‘Pay10’",
+        "authorisationDate": "06.11.2024",
+        "validity": null
+      },
+      {
+        "system": "PA- CB- I & O",
+        "authorisationDate": "06.11.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "payglocal-technologies-private-limited",
+    "name": "PayGlocal Technologies Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 45,
+    "systems": [
+      {
+        "system": "PA-O- ‘PayGlocal’",
+        "authorisationDate": "05.09.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "05.09.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "payment-gateway-solutions-private-limited",
+    "name": "Payment Gateway Solutions Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 46,
+    "systems": [
+      {
+        "system": "PA-O- ‘Paymentz’",
+        "authorisationDate": "19.12.2023",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "19.12.2023",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "19.12.2023",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "paysharp-private-limited",
+    "name": "Paysharp Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 47,
+    "systems": [
+      {
+        "system": "PA-O- ‘Paysharp’",
+        "authorisationDate": "30.08.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "30.08.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "paytm-payments-services-limited",
+    "name": "Paytm Payments Services Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 48,
+    "systems": [
+      {
+        "system": "PA-O",
+        "authorisationDate": "26.11.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "26.11.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "26.11.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "payu-payments-private-limited",
+    "name": "PayU Payments Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 49,
+    "systems": [
+      {
+        "system": "PA-O- ‘PayU’",
+        "authorisationDate": "13.05.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "13.05.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "13.05.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "pb-pay-private-limited",
+    "name": "PB Pay Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 50,
+    "systems": [
+      {
+        "system": "PA-O- ‘PB Pay’",
+        "authorisationDate": "06.02.2026",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "phi-commerce-private-limited",
+    "name": "Phi Commerce Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 51,
+    "systems": [
+      {
+        "system": "PA-O- ‘Payphi’",
+        "authorisationDate": "09.01.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "09.01.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "phonepe-limited-formerly-phonepe-private-limited",
+    "name": "PhonePe Limited (formerly PhonePe Private Limited)",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 52,
+    "systems": [
+      {
+        "system": "PA-O-‘PhonePe’",
+        "authorisationDate": "19.09.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "19.09.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "pine-labs-limited-formerly-known-as-pine-labs-private-limited",
+    "name": "Pine Labs Limited (formerly known as Pine Labs Private Limited)",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 53,
+    "systems": [
+      {
+        "system": "PA-O- ‘Pine Labs Online’",
+        "authorisationDate": "09.05.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "09.05.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "09.05.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "pluxee-india-private-limited-formerly-sodexo-svc-india-pvt-ltd",
+    "name": "Pluxee India Private Limited (formerly Sodexo SVC India Pvt. Ltd.,)",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 54,
+    "systems": [
+      {
+        "system": "PA-O- ‘Pluxee’",
+        "authorisationDate": "03.08.2026",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "03.08.2026",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "razorpay-payments-private-limited-formerly-razorpay-software-private-limited",
+    "name": "Razorpay Payments Private Limited (formerly Razorpay Software Private Limited)",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 55,
+    "systems": [
+      {
+        "system": "PA-O- ‘Razorpay’",
+        "authorisationDate": "19.12.2023",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "19.12.2023",
+        "validity": null
+      },
+      {
+        "system": "PA- CB- I & O",
+        "authorisationDate": "19.12.2023",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "resilient-innovations-private-limited-formerly-resilient-payments-private-limited",
+    "name": "Resilient Innovations Private Limited (formerly Resilient Payments Private Limited)",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 56,
+    "systems": [
+      {
+        "system": "PA-O- ‘BharatPe X’",
+        "authorisationDate": "08.04.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "08.04.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "sbi-payment-services-private-limited",
+    "name": "SBI Payment Services Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 57,
+    "systems": [
+      {
+        "system": "PA- O",
+        "authorisationDate": "14.10.2026",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "14.10.2026",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "skydo-technologies-private-limited",
+    "name": "Skydo Technologies Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 58,
+    "systems": [
+      {
+        "system": "PA-O-‘Skydo’",
+        "authorisationDate": "08.01.2026",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "08.01.2026",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "srs-live-technologies-private-limited",
+    "name": "SRS Live Technologies Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 59,
+    "systems": [
+      {
+        "system": "PA-O- ‘SabPaisa’",
+        "authorisationDate": "10.06.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "10.06.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "10.06.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "stripe-india-private-limited",
+    "name": "Stripe India Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 60,
+    "systems": [
+      {
+        "system": "PA-O- ‘Stripe’",
+        "authorisationDate": "15.01.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "tapits-technologies-private-limited",
+    "name": "Tapits Technologies Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 61,
+    "systems": [
+      {
+        "system": "PA-O- ‘Fingpay’",
+        "authorisationDate": "01.01.2026",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "01.01.2026",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "toucan-payments-india-private-limited",
+    "name": "Toucan Payments (India) Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 62,
+    "systems": [
+      {
+        "system": "PA- O – 'ToucanPay'",
+        "authorisationDate": "27.02.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "27.02.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "27.02.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "trade-pe-tech-private-limited",
+    "name": "Trade Pe Tech Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 63,
+    "systems": [
+      {
+        "system": "PA-CB-I- ‘Trade Pe’",
+        "authorisationDate": "08.09.2026",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "transaction-analysts-india-private-limited",
+    "name": "Transaction Analysts (India) Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 64,
+    "systems": [
+      {
+        "system": "PA- O- ‘TA’",
+        "authorisationDate": "18.06.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "18.06.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "unlimint-in-private-limited",
+    "name": "Unlimint IN Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 65,
+    "systems": [
+      {
+        "system": "PA-O- ‘Unlimit’",
+        "authorisationDate": "23.04.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "23.04.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "vay-network-services-private-limited",
+    "name": "Vay Network Services Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 66,
+    "systems": [
+      {
+        "system": "PA- O - ‘VendorToPay (V2P)’",
+        "authorisationDate": "24.03.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "wise-payments-india-private-limited",
+    "name": "Wise Payments India Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 67,
+    "systems": [
+      {
+        "system": "PA-CB- I",
+        "authorisationDate": "12.03.2026",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "worldline-epayments-india-private-limited",
+    "name": "Worldline ePayments India Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 68,
+    "systems": [
+      {
+        "system": "PA- O- 'Worldline'",
+        "authorisationDate": "30.04.2024",
+        "validity": null
+      },
+      {
+        "system": "PA- CB- I & O",
+        "authorisationDate": "30.04.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "xflow-payments-india-private-limited",
+    "name": "Xflow Payments India Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 69,
+    "systems": [
+      {
+        "system": "PA-O- ‘Xflow’",
+        "authorisationDate": "18.02.2026",
+        "validity": null
+      },
+      {
+        "system": "PA- CB- I & O",
+        "authorisationDate": "18.02.2026",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "xsilica-software-solutions-private-limited",
+    "name": "Xsilica Software Solutions Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 70,
+    "systems": [
+      {
+        "system": "PA- O- ‘PayG’",
+        "authorisationDate": "23.05.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "23.05.2025",
+        "validity": null
+      },
+      {
+        "system": "PA-CB- I & O",
+        "authorisationDate": "23.05.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "zaak-epayment-services-private-limited",
+    "name": "Zaak ePayment Services Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 71,
+    "systems": [
+      {
+        "system": "PA-O- ‘Zaakpay’",
+        "authorisationDate": "30.04.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "zoho-payment-technologies-private-limited",
+    "name": "Zoho Payment Technologies Private Limited",
+    "status": "authorised",
+    "type": "pa",
+    "category": "Payment Aggregators (PA-O, PA-P & PA-CB)",
+    "number": 72,
+    "systems": [
+      {
+        "system": "PA-O- ‘Zoho’",
+        "authorisationDate": "02.02.2024",
+        "validity": null
+      },
+      {
+        "system": "PA-P",
+        "authorisationDate": "02.02.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "electronic-payment-and-services-private-limited",
+    "name": "Electronic Payment and Services Private Limited",
+    "status": "authorised",
+    "type": "white-label-atm",
+    "category": "White Label ATM Operators",
+    "number": 1,
+    "systems": [
+      {
+        "system": "Installation and operation of WLAs known as ‘EPS Bancs’",
+        "authorisationDate": "04.10.2024",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "india1-payments-limited-formerly-bti-payments-pvt-ltd",
+    "name": "India1 Payments Limited (formerly BTI Payments Pvt. Ltd.)",
+    "status": "authorised",
+    "type": "white-label-atm",
+    "category": "White Label ATM Operators",
+    "number": 2,
+    "systems": [
+      {
+        "system": "Installation and operation of WLAs",
+        "authorisationDate": "12.02.2014",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "hitachi-payment-services-pvt-ltd",
+    "name": "Hitachi Payment Services Pvt. Ltd.",
+    "status": "authorised",
+    "type": "white-label-atm",
+    "category": "White Label ATM Operators",
+    "number": 3,
+    "systems": [
+      {
+        "system": "Installation and operation of WLAs known as ‘Money Spot’",
+        "authorisationDate": "25.11.2013",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "findi-india-limited-formerly-known-as-tata-communications-payment-solutions-ltd",
+    "name": "Findi India Limited (formerly known as Tata Communications Payment Solutions Ltd.)",
+    "status": "authorised",
+    "type": "white-label-atm",
+    "category": "White Label ATM Operators",
+    "number": 4,
+    "systems": [
+      {
+        "system": "Installation and operation of WLAs",
+        "authorisationDate": "03.05.2013",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "vakrangee-limited",
+    "name": "Vakrangee Limited",
+    "status": "authorised",
+    "type": "white-label-atm",
+    "category": "White Label ATM Operators",
+    "number": 5,
+    "systems": [
+      {
+        "system": "Installation and operation of WLAs",
+        "authorisationDate": "23.01.2014",
+        "validity": "Valid upto 31.03.2027"
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "boson-systems-private-limited-formerly-empays-payment-systems-india-pvt-ltd",
+    "name": "Boson Systems Private Limited (formerly Empays Payment Systems India Pvt. Ltd.)",
+    "status": "authorised",
+    "type": "imt",
+    "category": "Instant Money Transfer",
+    "number": 1,
+    "systems": [
+      {
+        "system": "Instant Money Transfer known as ‘IMT’",
+        "authorisationDate": "17.11.2014",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "a-treds-limited",
+    "name": "A.TREDS Limited",
+    "status": "authorised",
+    "type": "treds",
+    "category": "Trade Receivables Discounting System (TReDS)",
+    "number": 1,
+    "systems": [
+      {
+        "system": "TReDS system known as “INVOICEMART”",
+        "authorisationDate": "29.06.2017",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "kredx-platform-private-limited",
+    "name": "KredX Platform Private Limited",
+    "status": "authorised",
+    "type": "treds",
+    "category": "Trade Receivables Discounting System (TReDS)",
+    "number": 2,
+    "systems": [
+      {
+        "system": "TReDS system known as ‘DTX’",
+        "authorisationDate": "01.01.2025",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "mynd-solutions-private-limited",
+    "name": "Mynd Solutions Private Limited",
+    "status": "authorised",
+    "type": "treds",
+    "category": "Trade Receivables Discounting System (TReDS)",
+    "number": 3,
+    "systems": [
+      {
+        "system": "TReDS system known as M1xchange",
+        "authorisationDate": "20.03.2017",
+        "validity": null
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "receivables-exchange-of-india-limited-rxil",
+    "name": "Receivables Exchange of India Limited (RXIL)",
+    "status": "authorised",
+    "type": "treds",
+    "category": "Trade Receivables Discounting System (TReDS)",
+    "number": 4,
+    "systems": [
+      {
+        "system": "TReDS system known as RXIL",
+        "authorisationDate": "17.05.2017",
+        "validity": null,
+        "note": "Note: The entity was granted approval to commence operations w.e.f 01.12.2016"
+      }
+    ],
+    "status_label": null,
+    "status_text": null,
+    "remarks": null
+  },
+  {
+    "slug": "kaizen-automation-private-limited",
+    "name": "Kaizen Automation Private Limited",
+    "status": "revoked",
+    "type": null,
+    "category": "Certificates of Authorisation Revoked by the Reserve Bank of India in exercise of the powers conferred under the Payment and Settlement Systems Act, 2007",
+    "number": 1,
+    "systems": [
+      {
+        "system": "Issuance of Prepaid cards known as 'Go-Mumbai'",
+        "authorisationDate": "25.08.2009",
+        "validity": null
+      }
+    ],
+    "status_label": "Dates of Revocation (Date of Authorisation given in brackets)",
+    "status_text": "Revocation order issued on 05.04.2011 (25.08.2009)",
+    "remarks": null
+  },
+  {
+    "slug": "card-pro-solutions-pvt-ltd",
+    "name": "Card Pro Solutions Pvt. Ltd.",
+    "status": "revoked",
+    "type": null,
+    "category": "Certificates of Authorisation Revoked by the Reserve Bank of India in exercise of the powers conferred under the Payment and Settlement Systems Act, 2007",
+    "number": 2,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Dates of Revocation (Date of Authorisation given in brackets)",
+    "status_text": "Revocation order issued on 12.02.2020",
+    "remarks": null
+  },
+  {
+    "slug": "ags-transact-technologies-ltd",
+    "name": "AGS Transact Technologies Ltd.",
+    "status": "revoked",
+    "type": null,
+    "category": "Certificates of Authorisation Revoked by the Reserve Bank of India in exercise of the powers conferred under the Payment and Settlement Systems Act, 2007",
+    "number": 3,
+    "systems": [
+      {
+        "system": "Installation and operation of WLAs",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Dates of Revocation (Date of Authorisation given in brackets)",
+    "status_text": "Revocation order issued on 04.03.2021",
+    "remarks": null
+  },
+  {
+    "slug": "riddisiddhi-bullions-limited",
+    "name": "RiddiSiddhi Bullions Limited",
+    "status": "revoked",
+    "type": null,
+    "category": "Certificates of Authorisation Revoked by the Reserve Bank of India in exercise of the powers conferred under the Payment and Settlement Systems Act, 2007",
+    "number": 4,
+    "systems": [
+      {
+        "system": "Installation and operation of WLAs",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Dates of Revocation (Date of Authorisation given in brackets)",
+    "status_text": "Revocation order issued on 04.03.2021",
+    "remarks": null
+  },
+  {
+    "slug": "gi-technology-private-limited",
+    "name": "GI Technology Private Limited",
+    "status": "revoked",
+    "type": null,
+    "category": "Certificates of Authorisation Revoked by the Reserve Bank of India in exercise of the powers conferred under the Payment and Settlement Systems Act, 2007",
+    "number": 5,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments Card known as 'I Cash'",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Dates of Revocation (Date of Authorisation given in brackets)",
+    "status_text": "Revocation order issued on 20.10.2022",
+    "remarks": null
+  },
+  {
+    "slug": "uae-exchange-centre-llc-uae",
+    "name": "UAE Exchange Centre LLC, UAE",
+    "status": "revoked",
+    "type": null,
+    "category": "Certificates of Authorisation Revoked by the Reserve Bank of India in exercise of the powers conferred under the Payment and Settlement Systems Act, 2007",
+    "number": 6,
+    "systems": [
+      {
+        "system": "MTSS- cross border in-bound service (customer to customer) known as “Xpress Money”",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Dates of Revocation (Date of Authorisation given in brackets)",
+    "status_text": "Revocation order issued on 10.10.2024",
+    "remarks": null
+  },
+  {
+    "slug": "coinstar-money-transfer-ireland-limited-ireland",
+    "name": "Coinstar Money Transfer (Ireland) Limited, Ireland",
+    "status": "ceased",
+    "type": null,
+    "category": "Authorised entities whose Payment System operations have ceased.",
+    "number": 1,
+    "systems": [
+      {
+        "system": "Money Transfer Service – cross border in-bound service (customer to customer)",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Operations ceased from",
+    "status_text": "May 01, 2011",
+    "remarks": null
+  },
+  {
+    "slug": "done-card-utility-limited",
+    "name": "Done Card Utility Limited",
+    "status": "ceased",
+    "type": null,
+    "category": "Authorised entities whose Payment System operations have ceased.",
+    "number": 2,
+    "systems": [
+      {
+        "system": "Prepaid payment instruments known as 'Done Cards'",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Operations ceased from",
+    "status_text": "November 01, 2013",
+    "remarks": null
+  },
+  {
+    "slug": "oss-payment-solutions-pvt-ltd",
+    "name": "OSS Payment Solutions Pvt. Ltd.",
+    "status": "ceased",
+    "type": null,
+    "category": "Authorised entities whose Payment System operations have ceased.",
+    "number": 3,
+    "systems": [
+      {
+        "system": "Prepaid Payment instruments",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Operations ceased from",
+    "status_text": "January 01, 2014",
+    "remarks": null
+  },
+  {
+    "slug": "srei-infrastructure-finance-ltd",
+    "name": "SREI Infrastructure Finance Ltd.",
+    "status": "ceased",
+    "type": null,
+    "category": "Authorised entities whose Payment System operations have ceased.",
+    "number": 4,
+    "systems": [
+      {
+        "system": "Installation and operation of WLAs",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Operations ceased from",
+    "status_text": "March 31, 2019",
+    "remarks": null
+  },
+  {
+    "slug": "flytech-aviation-limited",
+    "name": "Flytech Aviation Limited",
+    "status": "ceased",
+    "type": null,
+    "category": "Authorised entities whose Payment System operations have ceased.",
+    "number": 5,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Operations ceased from",
+    "status_text": "June 30, 2019",
+    "remarks": null
+  },
+  {
+    "slug": "y-cash-software-solutions-private-limited",
+    "name": "Y-Cash Software Solutions Private Limited",
+    "status": "ceased",
+    "type": null,
+    "category": "Authorised entities whose Payment System operations have ceased.",
+    "number": 6,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments m-wallet known as ‘Y-Pay Cash’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Operations ceased from",
+    "status_text": "September 30, 2019",
+    "remarks": null
+  },
+  {
+    "slug": "my-mobile-payments-limited",
+    "name": "My Mobile Payments Limited",
+    "status": "ceased",
+    "type": null,
+    "category": "Authorised entities whose Payment System operations have ceased.",
+    "number": 7,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘MOM’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Operations ceased from",
+    "status_text": "October 31, 2019",
+    "remarks": null
+  },
+  {
+    "slug": "aircel-smart-money-limited",
+    "name": "Aircel Smart Money Limited",
+    "status": "ceased",
+    "type": null,
+    "category": "Authorised entities whose Payment System operations have ceased.",
+    "number": 8,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Operations ceased from",
+    "status_text": "June 30, 2020",
+    "remarks": null
+  },
+  {
+    "slug": "incashme-mobile-wallet-services-private-limited",
+    "name": "InCashMe Mobile Wallet Services Private Limited",
+    "status": "ceased",
+    "type": null,
+    "category": "Authorised entities whose Payment System operations have ceased.",
+    "number": 9,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Operations ceased from",
+    "status_text": "June 30, 2020",
+    "remarks": null
+  },
+  {
+    "slug": "eko-india-financial-services-private-limited",
+    "name": "Eko India Financial Services Private Limited",
+    "status": "ceased",
+    "type": null,
+    "category": "Authorised entities whose Payment System operations have ceased.",
+    "number": 10,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Operations ceased from",
+    "status_text": "December 31, 2021",
+    "remarks": null
+  },
+  {
+    "slug": "muthoot-vehicle-asset-finance-ltd",
+    "name": "Muthoot Vehicle & Asset Finance Ltd.",
+    "status": "ceased",
+    "type": null,
+    "category": "Authorised entities whose Payment System operations have ceased.",
+    "number": 11,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments e-wallet known as ‘Muthoot Money’ and m-wallet known as ‘Muthoot wallet’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Operations ceased from",
+    "status_text": "December 31, 2021",
+    "remarks": null
+  },
+  {
+    "slug": "federal-bank-ltd",
+    "name": "Federal Bank Ltd.",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 1,
+    "systems": [
+      {
+        "system": "ATM sharing with co-operative banks licensed by Reserve Bank under the BR Act, 1949 (AACS)",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "January 02, 2017",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "uti-infrastructure-technology-and-services-ltd",
+    "name": "UTI Infrastructure Technology and Services Ltd.",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 2,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as National Common Mobility Card (NCMC)",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "February 07, 2017",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "citrus-payment-solutions-pvt-ltd",
+    "name": "Citrus Payment Solutions Pvt. Ltd.",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 3,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Citrus Cash’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "April 19, 2017",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "beam-money-private-limited-nee-suvidha-starnet-pvt-ltd",
+    "name": "Beam Money Private Limited nee Suvidha Starnet Pvt. Ltd.",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 4,
+    "systems": [
+      {
+        "system": "Prepaid payment instruments known as ‘Beam Money’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "May 04, 2017",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "atom-technologies-limited",
+    "name": "Atom Technologies Limited",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 5,
+    "systems": [
+      {
+        "system": "Prepaid payment instruments known as ‘Atom Wallet’ and ‘Aquapay’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "July 4, 2017",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "buyindiaonline-com-inc-usa",
+    "name": "Buyindiaonline.com Inc., USA",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 6,
+    "systems": [
+      {
+        "system": "MTSS - cross border in-bound service (customer to customer)",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "July 31, 2017",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "paymate-india-pvt-limited",
+    "name": "PayMate India Pvt. Limited",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 7,
+    "systems": [
+      {
+        "system": "Prepaid payment instruments known as ‘Paymate Wallet’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "August 23, 2017",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "bajaj-finance-limited",
+    "name": "Bajaj Finance Limited",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 8,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "February 20, 2018",
+    "remarks": "The entity reapplied and was granted authorisation for Issuance and Operation of PPIs on May 4, 2021"
+  },
+  {
+    "slug": "freecharge-payment-technologies-private-limited-previously-klickpay-payment-services-private-limited",
+    "name": "Freecharge Payment Technologies Private limited (previously Klickpay Payment Services Private Limited)",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 9,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "April 10, 2018",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "yeldi-softcom-private-limited",
+    "name": "Yeldi Softcom Private Limited",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 10,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "May 15, 2018",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "the-shamrao-vithal-co-operative-bank-ltd",
+    "name": "The Shamrao Vithal Co-operative Bank Ltd.",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 11,
+    "systems": [
+      {
+        "system": "SVC Cache 24 Insta ATM Sharing Arrangement",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "April 10, 2018",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "tech-mahindra-limited-earlier-canvasm-technologies-ltd-was-performing-this-activity",
+    "name": "Tech Mahindra Limited (Earlier CanvasM Technologies Ltd. was performing this activity)",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 12,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments (m-wallet) known as ‘MoboMoney’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "August 28, 2018",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "tata-tele-nxtgen-solutions-limited-earlier-mmp-mobi-wallet-payment-systems-limited",
+    "name": "Tata Tele NXTGEN Solutions Limited (earlier MMP Mobi Wallet Payment Systems Limited)",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 13,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘mRupee’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "November 14, 2018",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "pyro-networks-pvt-ltd",
+    "name": "Pyro Networks Pvt. Ltd.",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 14,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments m-wallet known as ‘SpeedPay’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "March 30, 2019",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "supreme-securities-limited",
+    "name": "Supreme Securities Limited",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 15,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "August 02, 2019",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "vodafone-m-pesa-limited-earlier-mobile-commerce-solutions-ltd-was-performing-this-activity",
+    "name": "Vodafone m-pesa Limited (Earlier Mobile Commerce Solutions Ltd. was performing this activity)",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 16,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Vodafone M-pesa’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "September 30, 2019",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "delhi-integrated-multi-modal-transit-system-limited",
+    "name": "Delhi Integrated Multi- Modal Transit System Limited",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 17,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "July 10, 2020",
+    "remarks": "Customers or merchants having a valid claim, if any, on Delhi Integrated Multi-Modal Transit System Limited, as a PSO, can approach the company for settlement of their respective claims within three years from the date of this cancellation i.e. upto 10.07.2023"
+  },
+  {
+    "slug": "digitsecure-india-private-limited",
+    "name": "DigitSecure India Private Limited",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 18,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments e-wallet known as ‘HotRemit'",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "September 30, 2020",
+    "remarks": "Customers or merchants having a valid claim, if any, on DigitSecure India Private Limited, as a PSO, can approach the company for settlement of their respective claims within three years from the date of this cancellation i.e. upto 30.09.2023"
+  },
+  {
+    "slug": "kedia-infotech-ltd",
+    "name": "Kedia Infotech Ltd.",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 19,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Etran Wallet’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "September 30, 2020",
+    "remarks": "Customers or merchants having a valid claim, if any, on Kedia Infotech Ltd., as a PSO, can approach the company for settlement of their respective claims within three years from the date of this cancellation i.e. upto 30.09.2023"
+  },
+  {
+    "slug": "muthoot-finance-ltd",
+    "name": "Muthoot Finance Ltd.",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 20,
+    "systems": [
+      {
+        "system": "Installation and operation of WLAs",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "September 30, 2020",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "oxigen-services-india-private-limited",
+    "name": "Oxigen Services (India) Private Limited",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 21,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Oxigen Wallets’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "December 31, 2020",
+    "remarks": "Customers or merchants having a valid claim, if any, on Oxigen Services (India) Private Limited, as a PSO, can approach the company for settlement of their respective claims within three years from the date of this cancellation i.e.upto 31.12.2023"
+  },
+  {
+    "slug": "edenred-india-private-limited-nee-accor-services-pvt-ltd",
+    "name": "Edenred (India) Private Limited – nee Accor Services Pvt. Ltd.",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 22,
+    "systems": [
+      {
+        "system": "Meal and gift paper vouchers, meal and cafeteria cards, gift cards. The products are mainly under the brand name ‘Ticket/Ticket Restaurant/Ticket Compliments’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "April 30, 2021",
+    "remarks": "Customers or merchants having a valid claim, if any, on Edenred (India) Private Limited, as a PSO, can approach the company for settlement of their respective claims within three years from the date of this cancellation i.e.upto 30.04.2024"
+  },
+  {
+    "slug": "fast-encash-money-transfer-services-ltd",
+    "name": "Fast Encash Money Transfer Services Ltd.",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 23,
+    "systems": [
+      {
+        "system": "MTSS- cross border in-bound service (customer to customer)",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "March 31, 2023",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "oxigen-services-india-pvt-ltd",
+    "name": "Oxigen Services (India) Pvt Ltd",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 24,
+    "systems": [
+      {
+        "system": "Bharat Bill Payment Operating Unit (BBPOU) under Bharat Bill Payment System (BBPS)",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "June 01, 2023",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "zomato-payments-private-limited",
+    "name": "Zomato Payments Private Limited",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 25,
+    "systems": [
+      {
+        "system": "Online Payment Aggregator",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "July 05, 2024",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "r360-payment-services-private-limited",
+    "name": "R360 Payment Services Private Limited",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 26,
+    "systems": [
+      {
+        "system": "Online Payment Aggregator- ‘R360Pay’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "November 25, 2024",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "piramal-payment-services-limited",
+    "name": "Piramal Payment Services Limited",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 27,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as 'Piramal Pay'",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "November 17, 2025",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "groww-pay-services-private-limited",
+    "name": "Groww Pay Services Private Limited",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 28,
+    "systems": [
+      {
+        "system": "Payment Aggregator - Online- ‘Growwpay’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "January 06, 2026",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "mastercard-transaction-services-canada-inc-formerly-transfast-inc-canada-and-global-foreign-exchange-inc",
+    "name": "Mastercard Transaction Services (Canada) Inc.(formerly Transfast Inc., Canada and Global Foreign Exchange Inc.)",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 29,
+    "systems": [
+      {
+        "system": "MTSS- cross border in-bound service (customer to customer) known as \"Transfast\"",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "May 26, 2026",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "tata-payments-limited",
+    "name": "Tata Payments Limited",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 30,
+    "systems": [
+      {
+        "system": "PA- O- ‘ Tata Pay’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "July 03, 2026",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "hitachi-payment-services-private-limited",
+    "name": "Hitachi Payment Services Private Limited",
+    "status": "surrendered",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled on account of voluntary surrender by the entity.",
+    "number": 31,
+    "systems": [
+      {
+        "system": "PA-O- ‘Hitachi Payments’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "August 31, 2026",
+    "remarks": "Nil"
+  },
+  {
+    "slug": "airtel-m-commerce-services-ltd",
+    "name": "Airtel M Commerce Services Ltd.",
+    "status": "cancelled",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled as per regulatory requirement.",
+    "number": 1,
+    "systems": [
+      {
+        "system": "Prepaid payment instruments known as Stored Value Card Wallet (SCW) ‘Airtel Money’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "8.3.2017",
+    "remarks": "The entity has converted to Airtel Payments Bank Limited (APBL) which has been permitted to continue the PPI business."
+  },
+  {
+    "slug": "one97-communications-ltd",
+    "name": "One97 Communications Ltd.",
+    "status": "cancelled",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled as per regulatory requirement.",
+    "number": 2,
+    "systems": [
+      {
+        "system": "Mobile based Prepaid Payment Instruments m- Wallet known as ‘Paytm wallet’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "25.07.2017",
+    "remarks": "The entity has transferred its PPI business (Paytm wallet) to Paytm Payments Bank Limited (PPBL) as permitted by RBI."
+  },
+  {
+    "slug": "fino-paytech-ltd-earlier-alpha-payment-services-india-pvt-ltd-erstwhile-nokia-mobile-payment-services-india-pvt-ltd-was-performing-this-activity",
+    "name": "Fino Paytech Ltd. (Earlier Alpha Payment Services India Pvt. Ltd.(erstwhile Nokia Mobile Payment Services India Pvt. Ltd.) was performing this activity)",
+    "status": "cancelled",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled as per regulatory requirement.",
+    "number": 3,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "06.10.2017",
+    "remarks": "The entity has transferred its PPI business to the FINO Payments Bank Ltd as permitted by RBI."
+  },
+  {
+    "slug": "idea-mobile-commerce-services-ltd",
+    "name": "Idea Mobile Commerce Services Ltd.",
+    "status": "cancelled",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled as per regulatory requirement.",
+    "number": 4,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Idea Money’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "13.05.2018",
+    "remarks": "The entity has transferred its PPI business to the Aditya Birla Idea Payments Bank Ltd as permitted by RBI."
+  },
+  {
+    "slug": "reliance-payment-solution-limited",
+    "name": "Reliance Payment Solution Limited",
+    "status": "cancelled",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled as per regulatory requirement.",
+    "number": 5,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Jio Money’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "31.05.2018",
+    "remarks": "The entity has transferred its PPI business to the Jio Payments Bank Ltd as permitted by RBI."
+  },
+  {
+    "slug": "qwikcilver-solutions-pvt-ltd",
+    "name": "QwikCilver Solutions Pvt. Ltd.",
+    "status": "cancelled",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled as per regulatory requirement.",
+    "number": 6,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments, Co-branded gift card known as ‘Issued by QwikCilver’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "26.05.2023",
+    "remarks": "The entity has transferred its PPI business to Pine Labs Private Limited."
+  },
+  {
+    "slug": "garagepreneurs-internet-private-limited",
+    "name": "Garagepreneurs Internet Private Limited",
+    "status": "cancelled",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System have been cancelled as per regulatory requirement.",
+    "number": 7,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘slice’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Cancelled on",
+    "status_text": "03.12.2024",
+    "remarks": "The entity has been amalgamated with North East Small Finance Bank Limited (NESFB)."
+  },
+  {
+    "slug": "nucleus-software-exports-limited",
+    "name": "Nucleus Software Exports Limited",
+    "status": "cancellation_in_process",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System is under process of cancellation as per regulatory requirement/Voluntary Surrender",
+    "number": 1,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘PaySe’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Remarks",
+    "status_text": "Under process due to Voluntary Surrender",
+    "remarks": null
+  },
+  {
+    "slug": "tata-payments-limited",
+    "name": "Tata Payments Limited",
+    "status": "cancellation_in_process",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System is under process of cancellation as per regulatory requirement/Voluntary Surrender",
+    "number": 2,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments known as ‘Tata Pay’",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Remarks",
+    "status_text": "Under process due to Voluntary Surrender",
+    "remarks": null
+  },
+  {
+    "slug": "rapipay-fintech-private-limited-formerly-virgosoft-it-services-private-limited",
+    "name": "RapiPay Fintech Private Limited (formerly Virgosoft IT Services Private Limited)",
+    "status": "cancellation_in_process",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System is under process of cancellation as per regulatory requirement/Voluntary Surrender",
+    "number": 3,
+    "systems": [
+      {
+        "system": "Prepaid Payment Instruments",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Remarks",
+    "status_text": "Under process due to Voluntary Surrender",
+    "remarks": null
+  },
+  {
+    "slug": "c2fo-factoring-solutions-private-limited",
+    "name": "C2FO Factoring Solutions Private Limited",
+    "status": "cancellation_in_process",
+    "type": null,
+    "category": "Entities whose Certificate of Authorisation to operate a Payment System is under process of cancellation as per regulatory requirement/Voluntary Surrender",
+    "number": 4,
+    "systems": [
+      {
+        "system": "TReDS system known as 'C2treds'",
+        "authorisationDate": null,
+        "validity": null
+      }
+    ],
+    "status_label": "Remarks",
+    "status_text": "Under process due to Voluntary Surrender",
+    "remarks": null
+  }
+]
